@@ -1,0 +1,359 @@
+order_id,order_date,branch,product,category,quantity,unit_price,customer,source_file,revenue
+ORD-3097,2026-01-01,Islamabad,Standing Desk,Furniture,8.0,32999.0,Green Grocers,islamabad_sales.xlsx,263992.0
+ORD-2093,2026-01-01,Karachi,Laptop Stand,Electronics,6.0,3499.0,City Mart,karachi_sales.csv,20994.0
+ORD-3035,2026-01-02,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,9.0,499.0,Walk-In Customer,islamabad_sales.xlsx,4491.0
+ORD-2027,2026-01-02,Karachi,Office Chair,Furniture,8.0,18999.0,Walk-In Customer,karachi_sales.csv,151992.0
+ORD-3050,2026-01-02,Islamabad,Usb-C Cable,Electronics,7.0,899.0,Walk-In Customer,islamabad_sales.xlsx,6293.0
+ORD-2110,2026-01-03,Karachi,Usb-C Cable,Electronics,2.0,899.0,Tech Solutions Ltd,karachi_sales.csv,1798.0
+ORD-3027,2026-01-04,Islamabad,Backpack,Lifestyle,1.0,4499.0,Tech Solutions Ltd,islamabad_sales.xlsx,4499.0
+ORD-1093,2026-01-04,Lahore,Water Bottle 1L,Lifestyle,5.0,1299.0,Metro Pharmacy,lahore_sales.csv,6495.0
+ORD-1132,2026-01-05,Lahore,Desk Organizer,Office Supplies,3.0,1799.0,Green Grocers,lahore_sales.csv,5397.0
+ORD-1030,2026-01-05,Lahore,Ballpoint Pen (Pack Of 10),Stationery,2.0,499.0,Tech Solutions Ltd,lahore_sales.csv,998.0
+ORD-3040,2026-01-05,Islamabad,Water Bottle 1L,Lifestyle,10.0,1299.0,Hotel Pearl,islamabad_sales.xlsx,12990.0
+ORD-2107,2026-01-06,Karachi,Desk Organizer,Office Supplies,5.0,1799.0,Ahmed Traders,karachi_sales.csv,8995.0
+ORD-1007,2026-01-07,Lahore,Wireless Mouse,Electronics,2.0,2499.0,Metro Pharmacy,karachi_sales.csv,4998.0
+ORD-3100,2026-01-08,Islamabad,Desk Organizer,Office Supplies,5.0,1799.0,Walk-In Customer,islamabad_sales.xlsx,8995.0
+ORD-1110,2026-01-08,Lahore,Standing Desk,Furniture,2.0,32999.0,Walk-In Customer,lahore_sales.csv,65998.0
+ORD-2019,2026-01-10,Karachi,Water Bottle 1L,Lifestyle,8.0,1299.0,Green Grocers,karachi_sales.csv,10392.0
+ORD-1010,2026-01-11,Lahore,Wireless Mouse,Electronics,6.0,2499.0,Bright School,lahore_sales.csv,14994.0
+ORD-1139,2026-01-12,Lahore,Notebook A5,Stationery,4.0,350.0,Metro Pharmacy,lahore_sales.csv,1400.0
+ORD-3075,2026-01-14,Islamabad,Usb-C Cable,Electronics,10.0,899.0,Hotel Pearl,islamabad_sales.xlsx,8990.0
+ORD-1140,2026-01-15,Lahore,Ballpoint Pen (Pack Of 10),Stationery,6.0,499.0,Metro Pharmacy,lahore_sales.csv,2994.0
+ORD-1077,2026-01-15,Lahore,Notebook A5,Stationery,2.0,350.0,Ahmed Traders,lahore_sales.csv,700.0
+ORD-2048,2026-01-16,Karachi,Desk Organizer,Office Supplies,1.0,1799.0,Tech Solutions Ltd,karachi_sales.csv,1799.0
+ORD-1056,2026-01-16,Lahore,Wireless Mouse,Electronics,9.0,2499.0,Metro Pharmacy,lahore_sales.csv,22491.0
+ORD-1106,2026-01-16,Lahore,Standing Desk,Furniture,2.0,32999.0,Tech Solutions Ltd,lahore_sales.csv,65998.0
+ORD-2073,2026-01-16,Karachi,Ballpoint Pen (Pack Of 10),Stationery,2.0,499.0,City Mart,karachi_sales.csv,998.0
+ORD-1032,2026-01-17,Lahore,Laptop Stand,Electronics,8.0,3499.0,Walk-In Customer,lahore_sales.csv,27992.0
+ORD-2015,2026-01-17,Karachi,Wireless Mouse,Electronics,9.0,2499.0,Green Grocers,karachi_sales.csv,22491.0
+ORD-1103,2026-01-18,Lahore,Water Bottle 1L,Lifestyle,11.0,1299.0,City Mart,lahore_sales.csv,14289.0
+ORD-2111,2026-01-18,Karachi,Backpack,Lifestyle,9.0,4499.0,Green Grocers,karachi_sales.csv,40491.0
+ORD-2020,2026-01-18,Karachi,Usb-C Cable,Electronics,11.0,899.0,Hotel Pearl,karachi_sales.csv,9889.0
+ORD-1078,2026-01-18,Lahore,Laptop Stand,Electronics,10.0,3499.0,Tech Solutions Ltd,lahore_sales.csv,34990.0
+ORD-1118,2026-01-19,Lahore,Usb-C Cable,Electronics,3.0,899.0,Ahmed Traders,lahore_sales.csv,2697.0
+ORD-3026,2026-01-19,Islamabad,Notebook A5,Stationery,1.0,350.0,Ahmed Traders,islamabad_sales.xlsx,350.0
+ORD-1031,2026-01-20,Lahore,Ballpoint Pen (Pack Of 10),Stationery,8.0,499.0,Walk-In Customer,lahore_sales.csv,3992.0
+ORD-3087,2026-01-20,Islamabad,Water Bottle 1L,Lifestyle,8.0,1299.0,Bright School,islamabad_sales.xlsx,10392.0
+ORD-3076,2026-01-21,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,4.0,499.0,Metro Pharmacy,islamabad_sales.xlsx,1996.0
+ORD-2044,2026-01-22,Karachi,Usb-C Cable,Electronics,1.0,899.0,City Mart,karachi_sales.csv,899.0
+ORD-2046,2026-01-22,Karachi,Desk Organizer,Office Supplies,1.0,1799.0,Hotel Pearl,karachi_sales.csv,1799.0
+ORD-1058,2026-01-22,Lahore,Usb-C Cable,Electronics,4.0,899.0,Ahmed Traders,lahore_sales.csv,3596.0
+ORD-3017,2026-01-22,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,3.0,499.0,Tech Solutions Ltd,islamabad_sales.xlsx,1497.0
+ORD-2104,2026-01-22,Karachi,Laptop Stand,Electronics,10.0,3499.0,Metro Pharmacy,karachi_sales.csv,34990.0
+ORD-2098,2026-01-22,Karachi,Office Chair,Furniture,1.0,18999.0,Green Grocers,karachi_sales.csv,18999.0
+ORD-2103,2026-01-23,Karachi,Wireless Mouse,Electronics,3.0,2499.0,Metro Pharmacy,karachi_sales.csv,7497.0
+ORD-3098,2026-01-23,Islamabad,Notebook A5,Stationery,4.0,350.0,Bright School,islamabad_sales.xlsx,1400.0
+ORD-1081,2026-01-23,Lahore,Backpack,Lifestyle,10.0,4499.0,Ahmed Traders,lahore_sales.csv,44990.0
+ORD-1017,2026-01-23,Lahore,Desk Organizer,Office Supplies,10.0,1799.0,Hotel Pearl,lahore_sales.csv,17990.0
+ORD-2079,2026-01-24,Karachi,Standing Desk,Furniture,7.0,32999.0,Walk-In Customer,karachi_sales.csv,230993.0
+ORD-2025,2026-01-24,Karachi,Ballpoint Pen (Pack Of 10),Stationery,7.0,499.0,City Mart,karachi_sales.csv,3493.0
+ORD-2002,2026-01-25,Karachi,Wireless Mouse,Electronics,4.0,2499.0,Hotel Pearl,karachi_sales.csv,9996.0
+ORD-2089,2026-01-26,Karachi,Backpack,Lifestyle,1.0,4499.0,Bright School,karachi_sales.csv,4499.0
+ORD-1101,2026-01-26,Lahore,Water Bottle 1L,Lifestyle,1.0,1299.0,Tech Solutions Ltd,lahore_sales.csv,1299.0
+ORD-3047,2026-01-26,Islamabad,Water Bottle 1L,Lifestyle,10.0,1299.0,Hotel Pearl,islamabad_sales.xlsx,12990.0
+ORD-2041,2026-01-26,Karachi,Office Chair,Furniture,4.0,18999.0,City Mart,karachi_sales.csv,75996.0
+ORD-2072,2026-01-27,Karachi,Notebook A5,Stationery,3.0,350.0,Hotel Pearl,karachi_sales.csv,1050.0
+ORD-1116,2026-01-27,Lahore,Desk Organizer,Office Supplies,10.0,1799.0,City Mart,lahore_sales.csv,17990.0
+ORD-1042,2026-01-28,Lahore,Standing Desk,Furniture,2.0,32999.0,City Mart,lahore_sales.csv,65998.0
+ORD-3089,2026-01-28,Islamabad,Desk Organizer,Office Supplies,8.0,1799.0,Tech Solutions Ltd,islamabad_sales.xlsx,14392.0
+ORD-1133,2026-01-28,Lahore,Wireless Mouse,Electronics,4.0,2499.0,Metro Pharmacy,lahore_sales.csv,9996.0
+ORD-2070,2026-01-29,Karachi,Notebook A5,Stationery,1.0,350.0,Metro Pharmacy,karachi_sales.csv,350.0
+ORD-1038,2026-01-30,Lahore,Water Bottle 1L,Lifestyle,8.0,1299.0,Bright School,lahore_sales.csv,10392.0
+ORD-1047,2026-01-30,Lahore,Ballpoint Pen (Pack Of 10),Stationery,3.0,499.0,City Mart,lahore_sales.csv,1497.0
+ORD-2023,2026-01-31,Karachi,Usb-C Cable,Electronics,2.0,899.0,Walk-In Customer,karachi_sales.csv,1798.0
+ORD-2005,2026-01-31,Karachi,Water Bottle 1L,Lifestyle,9.0,1299.0,City Mart,karachi_sales.csv,11691.0
+ORD-2024,2026-01-31,Karachi,Wireless Mouse,Electronics,8.0,2499.0,Green Grocers,karachi_sales.csv,19992.0
+ORD-1122,2026-01-31,Lahore,Office Chair,Furniture,9.0,18999.0,Ahmed Traders,lahore_sales.csv,170991.0
+ORD-3053,2026-01-31,Islamabad,Water Bottle 1L,Lifestyle,5.0,1299.0,Walk-In Customer,islamabad_sales.xlsx,6495.0
+ORD-1028,2026-01-31,Lahore,Water Bottle 1L,Lifestyle,7.0,1299.0,Walk-In Customer,lahore_sales.csv,9093.0
+ORD-1090,2026-02-01,Lahore,Water Bottle 1L,Lifestyle,9.0,1299.0,City Mart,lahore_sales.csv,11691.0
+ORD-1119,2026-02-01,Lahore,Laptop Stand,Electronics,4.0,3499.0,Hotel Pearl,lahore_sales.csv,13996.0
+ORD-2081,2026-02-01,Karachi,Office Chair,Furniture,1.0,18999.0,Metro Pharmacy,karachi_sales.csv,18999.0
+ORD-3034,2026-02-01,Islamabad,Desk Organizer,Office Supplies,8.0,1799.0,Green Grocers,islamabad_sales.xlsx,14392.0
+ORD-1111,2026-02-02,Lahore,Laptop Stand,Electronics,9.0,3499.0,Hotel Pearl,lahore_sales.csv,31491.0
+ORD-1113,2026-02-03,Lahore,Desk Organizer,Office Supplies,5.0,1799.0,City Mart,lahore_sales.csv,8995.0
+ORD-3038,2026-02-04,Islamabad,Usb-C Cable,Electronics,9.0,899.0,Metro Pharmacy,islamabad_sales.xlsx,8091.0
+ORD-1084,2026-02-06,Lahore,Water Bottle 1L,Lifestyle,10.0,1299.0,Metro Pharmacy,lahore_sales.csv,12990.0
+ORD-2055,2026-02-07,Karachi,Office Chair,Furniture,4.0,18999.0,City Mart,karachi_sales.csv,75996.0
+ORD-1002,2026-02-08,Lahore,Standing Desk,Furniture,6.0,32999.0,Bright School,karachi_sales.csv,197994.0
+ORD-2039,2026-02-12,Karachi,Office Chair,Furniture,1.0,18999.0,Walk-In Customer,karachi_sales.csv,18999.0
+ORD-1008,2026-02-12,Lahore,Office Chair,Furniture,7.0,18999.0,Metro Pharmacy,karachi_sales.csv,132993.0
+ORD-1049,2026-02-12,Lahore,Office Chair,Furniture,2.0,18999.0,City Mart,lahore_sales.csv,37998.0
+ORD-2016,2026-02-15,Karachi,Notebook A5,Stationery,10.0,350.0,Walk-In Customer,karachi_sales.csv,3500.0
+ORD-3039,2026-02-16,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,1.0,499.0,Hotel Pearl,islamabad_sales.xlsx,499.0
+ORD-1066,2026-02-17,Lahore,Notebook A5,Stationery,3.0,350.0,City Mart,lahore_sales.csv,1050.0
+ORD-1069,2026-02-17,Lahore,Wireless Mouse,Electronics,2.0,2499.0,Metro Pharmacy,lahore_sales.csv,4998.0
+ORD-1071,2026-02-17,Lahore,Standing Desk,Furniture,6.0,32999.0,Walk-In Customer,lahore_sales.csv,197994.0
+ORD-2099,2026-02-18,Karachi,Wireless Mouse,Electronics,1.0,2499.0,Ahmed Traders,karachi_sales.csv,2499.0
+ORD-2064,2026-02-18,Karachi,Ballpoint Pen (Pack Of 10),Stationery,9.0,499.0,Bright School,karachi_sales.csv,4491.0
+ORD-1003,2026-02-19,Lahore,Office Chair,Furniture,8.0,18999.0,Metro Pharmacy,karachi_sales.csv,151992.0
+ORD-1076,2026-02-19,Lahore,Ballpoint Pen (Pack Of 10),Stationery,11.0,499.0,Green Grocers,lahore_sales.csv,5489.0
+ORD-3052,2026-02-20,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,10.0,499.0,Hotel Pearl,islamabad_sales.xlsx,4990.0
+ORD-1012,2026-02-20,Lahore,Backpack,Lifestyle,3.0,4499.0,Bright School,lahore_sales.csv,13497.0
+ORD-3090,2026-02-21,Islamabad,Office Chair,Furniture,4.0,18999.0,Metro Pharmacy,islamabad_sales.xlsx,75996.0
+ORD-3069,2026-02-21,Islamabad,Backpack,Lifestyle,5.0,4499.0,Ahmed Traders,islamabad_sales.xlsx,22495.0
+ORD-1014,2026-02-22,Lahore,Standing Desk,Furniture,4.0,32999.0,City Mart,lahore_sales.csv,131996.0
+ORD-2116,2026-02-23,Karachi,Standing Desk,Furniture,6.0,32999.0,Bright School,karachi_sales.csv,197994.0
+ORD-1123,2026-02-23,Lahore,Office Chair,Furniture,4.0,18999.0,City Mart,lahore_sales.csv,75996.0
+ORD-3099,2026-02-23,Islamabad,Standing Desk,Furniture,9.0,32999.0,Tech Solutions Ltd,islamabad_sales.xlsx,296991.0
+ORD-1131,2026-02-23,Lahore,Desk Organizer,Office Supplies,2.0,1799.0,Metro Pharmacy,lahore_sales.csv,3598.0
+ORD-1050,2026-02-24,Lahore,Standing Desk,Furniture,7.0,32999.0,Walk-In Customer,lahore_sales.csv,230993.0
+ORD-3015,2026-02-24,Islamabad,Wireless Mouse,Electronics,8.0,2499.0,City Mart,islamabad_sales.xlsx,19992.0
+ORD-1086,2026-02-25,Lahore,Standing Desk,Furniture,6.0,32999.0,Green Grocers,lahore_sales.csv,197994.0
+ORD-3046,2026-02-25,Islamabad,Water Bottle 1L,Lifestyle,1.0,1299.0,City Mart,islamabad_sales.xlsx,1299.0
+ORD-1099,2026-02-25,Lahore,Office Chair,Furniture,5.0,18999.0,Green Grocers,lahore_sales.csv,94995.0
+ORD-2119,2026-02-26,Karachi,Desk Organizer,Office Supplies,3.0,1799.0,Green Grocers,karachi_sales.csv,5397.0
+ORD-3037,2026-02-26,Islamabad,Standing Desk,Furniture,8.0,32999.0,Walk-In Customer,islamabad_sales.xlsx,263992.0
+ORD-2068,2026-02-26,Karachi,Notebook A5,Stationery,10.0,350.0,Tech Solutions Ltd,karachi_sales.csv,3500.0
+ORD-2069,2026-02-26,Karachi,Desk Organizer,Office Supplies,5.0,1799.0,City Mart,karachi_sales.csv,8995.0
+ORD-1027,2026-02-27,Lahore,Ballpoint Pen (Pack Of 10),Stationery,4.0,499.0,Tech Solutions Ltd,lahore_sales.csv,1996.0
+ORD-1114,2026-03-01,Lahore,Ballpoint Pen (Pack Of 10),Stationery,7.0,499.0,Tech Solutions Ltd,lahore_sales.csv,3493.0
+ORD-1029,2026-03-02,Lahore,Desk Organizer,Office Supplies,4.0,1799.0,Hotel Pearl,lahore_sales.csv,7196.0
+ORD-3036,2026-03-02,Islamabad,Usb-C Cable,Electronics,8.0,899.0,Walk-In Customer,islamabad_sales.xlsx,7192.0
+ORD-3002,2026-03-02,Islamabad,Water Bottle 1L,Lifestyle,9.0,1299.0,City Mart,islamabad_sales.xlsx,11691.0
+ORD-2058,2026-03-02,Karachi,Laptop Stand,Electronics,1.0,3499.0,Hotel Pearl,karachi_sales.csv,3499.0
+ORD-3020,2026-03-03,Islamabad,Notebook A5,Stationery,9.0,350.0,Tech Solutions Ltd,islamabad_sales.xlsx,3150.0
+ORD-1059,2026-03-03,Lahore,Standing Desk,Furniture,3.0,32999.0,Bright School,lahore_sales.csv,98997.0
+ORD-1057,2026-03-03,Lahore,Desk Organizer,Office Supplies,11.0,1799.0,Metro Pharmacy,lahore_sales.csv,19789.0
+ORD-1128,2026-03-04,Lahore,Standing Desk,Furniture,2.0,32999.0,Hotel Pearl,lahore_sales.csv,65998.0
+ORD-3096,2026-03-04,Islamabad,Wireless Mouse,Electronics,11.0,2499.0,Ahmed Traders,islamabad_sales.xlsx,27489.0
+ORD-2085,2026-03-06,Karachi,Standing Desk,Furniture,9.0,32999.0,City Mart,karachi_sales.csv,296991.0
+ORD-1054,2026-03-07,Lahore,Ballpoint Pen (Pack Of 10),Stationery,10.0,499.0,Green Grocers,lahore_sales.csv,4990.0
+ORD-1061,2026-03-07,Lahore,Backpack,Lifestyle,7.0,4499.0,Tech Solutions Ltd,lahore_sales.csv,31493.0
+ORD-2066,2026-03-07,Karachi,Laptop Stand,Electronics,8.0,3499.0,Bright School,karachi_sales.csv,27992.0
+ORD-3011,2026-03-08,Islamabad,Desk Organizer,Office Supplies,3.0,1799.0,Ahmed Traders,islamabad_sales.xlsx,5397.0
+ORD-2090,2026-03-09,Karachi,Water Bottle 1L,Lifestyle,3.0,1299.0,Hotel Pearl,karachi_sales.csv,3897.0
+ORD-2078,2026-03-10,Karachi,Laptop Stand,Electronics,9.0,3499.0,Tech Solutions Ltd,karachi_sales.csv,31491.0
+ORD-1048,2026-03-10,Lahore,Water Bottle 1L,Lifestyle,1.0,1299.0,Hotel Pearl,lahore_sales.csv,1299.0
+ORD-3019,2026-03-11,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,6.0,499.0,Ahmed Traders,islamabad_sales.xlsx,2994.0
+ORD-3033,2026-03-12,Islamabad,Standing Desk,Furniture,11.0,32999.0,Green Grocers,islamabad_sales.xlsx,362989.0
+ORD-3028,2026-03-13,Islamabad,Office Chair,Furniture,5.0,18999.0,Green Grocers,islamabad_sales.xlsx,94995.0
+ORD-2007,2026-03-15,Karachi,Laptop Stand,Electronics,6.0,3499.0,Hotel Pearl,karachi_sales.csv,20994.0
+ORD-1004,2026-03-15,Lahore,Ballpoint Pen (Pack Of 10),Stationery,6.0,499.0,Hotel Pearl,karachi_sales.csv,2994.0
+ORD-1023,2026-03-15,Lahore,Usb-C Cable,Electronics,1.0,899.0,City Mart,lahore_sales.csv,899.0
+ORD-1024,2026-03-15,Lahore,Backpack,Lifestyle,10.0,4499.0,Green Grocers,lahore_sales.csv,44990.0
+ORD-3051,2026-03-16,Islamabad,Desk Organizer,Office Supplies,3.0,1799.0,Tech Solutions Ltd,islamabad_sales.xlsx,5397.0
+ORD-1108,2026-03-16,Lahore,Office Chair,Furniture,10.0,18999.0,City Mart,lahore_sales.csv,189990.0
+ORD-3085,2026-03-17,Islamabad,Water Bottle 1L,Lifestyle,10.0,1299.0,Tech Solutions Ltd,islamabad_sales.xlsx,12990.0
+ORD-3045,2026-03-17,Islamabad,Laptop Stand,Electronics,5.0,3499.0,Green Grocers,islamabad_sales.xlsx,17495.0
+ORD-2052,2026-03-17,Karachi,Ballpoint Pen (Pack Of 10),Stationery,9.0,499.0,Green Grocers,karachi_sales.csv,4491.0
+ORD-1135,2026-03-17,Lahore,Standing Desk,Furniture,1.0,32999.0,Walk-In Customer,lahore_sales.csv,32999.0
+ORD-1025,2026-03-17,Lahore,Standing Desk,Furniture,6.0,32999.0,Hotel Pearl,lahore_sales.csv,197994.0
+ORD-2097,2026-03-18,Karachi,Standing Desk,Furniture,6.0,32999.0,Green Grocers,karachi_sales.csv,197994.0
+ORD-3013,2026-03-19,Islamabad,Desk Organizer,Office Supplies,1.0,1799.0,Green Grocers,islamabad_sales.xlsx,1799.0
+ORD-2115,2026-03-19,Karachi,Office Chair,Furniture,7.0,18999.0,Ahmed Traders,karachi_sales.csv,132993.0
+ORD-1098,2026-03-19,Lahore,Office Chair,Furniture,9.0,18999.0,Ahmed Traders,lahore_sales.csv,170991.0
+ORD-1015,2026-03-20,Lahore,Standing Desk,Furniture,6.0,32999.0,Green Grocers,lahore_sales.csv,197994.0
+ORD-2076,2026-03-20,Karachi,Office Chair,Furniture,6.0,18999.0,Bright School,karachi_sales.csv,113994.0
+ORD-2120,2026-03-21,Karachi,Backpack,Lifestyle,8.0,4499.0,Metro Pharmacy,karachi_sales.csv,35992.0
+ORD-3080,2026-03-21,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,5.0,499.0,Green Grocers,islamabad_sales.xlsx,2495.0
+ORD-1074,2026-03-22,Lahore,Usb-C Cable,Electronics,5.0,899.0,Hotel Pearl,lahore_sales.csv,4495.0
+ORD-2009,2026-03-22,Karachi,Office Chair,Furniture,5.0,18999.0,Green Grocers,karachi_sales.csv,94995.0
+ORD-3044,2026-03-22,Islamabad,Desk Organizer,Office Supplies,9.0,1799.0,Walk-In Customer,islamabad_sales.xlsx,16191.0
+ORD-1046,2026-03-22,Lahore,Backpack,Lifestyle,3.0,4499.0,Walk-In Customer,lahore_sales.csv,13497.0
+ORD-1127,2026-03-22,Lahore,Wireless Mouse,Electronics,5.0,2499.0,Green Grocers,lahore_sales.csv,12495.0
+ORD-1079,2026-03-22,Lahore,Desk Organizer,Office Supplies,2.0,1799.0,Walk-In Customer,lahore_sales.csv,3598.0
+ORD-2112,2026-03-23,Karachi,Office Chair,Furniture,3.0,18999.0,City Mart,karachi_sales.csv,56997.0
+ORD-2118,2026-03-24,Karachi,Wireless Mouse,Electronics,9.0,2499.0,Ahmed Traders,karachi_sales.csv,22491.0
+ORD-1082,2026-03-24,Lahore,Ballpoint Pen (Pack Of 10),Stationery,10.0,499.0,Bright School,lahore_sales.csv,4990.0
+ORD-1065,2026-03-24,Lahore,Ballpoint Pen (Pack Of 10),Stationery,10.0,499.0,Green Grocers,lahore_sales.csv,4990.0
+ORD-3073,2026-03-24,Islamabad,Usb-C Cable,Electronics,9.0,899.0,Tech Solutions Ltd,islamabad_sales.xlsx,8091.0
+ORD-1036,2026-03-25,Lahore,Wireless Mouse,Electronics,8.0,2499.0,Hotel Pearl,lahore_sales.csv,19992.0
+ORD-1091,2026-03-25,Lahore,Ballpoint Pen (Pack Of 10),Stationery,4.0,499.0,Walk-In Customer,lahore_sales.csv,1996.0
+ORD-2030,2026-03-25,Karachi,Water Bottle 1L,Lifestyle,1.0,1299.0,Tech Solutions Ltd,karachi_sales.csv,1299.0
+ORD-1137,2026-03-26,Lahore,Office Chair,Furniture,11.0,18999.0,Bright School,lahore_sales.csv,208989.0
+ORD-2029,2026-03-27,Karachi,Water Bottle 1L,Lifestyle,10.0,1299.0,Walk-In Customer,karachi_sales.csv,12990.0
+ORD-3062,2026-03-27,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,5.0,499.0,City Mart,islamabad_sales.xlsx,2495.0
+ORD-2105,2026-03-28,Karachi,Desk Organizer,Office Supplies,6.0,1799.0,Metro Pharmacy,karachi_sales.csv,10794.0
+ORD-2088,2026-03-28,Karachi,Desk Organizer,Office Supplies,3.0,1799.0,Hotel Pearl,karachi_sales.csv,5397.0
+ORD-1136,2026-03-28,Lahore,Notebook A5,Stationery,8.0,350.0,Hotel Pearl,lahore_sales.csv,2800.0
+ORD-3006,2026-03-28,Islamabad,Usb-C Cable,Electronics,11.0,899.0,Walk-In Customer,islamabad_sales.xlsx,9889.0
+ORD-2049,2026-03-29,Karachi,Backpack,Lifestyle,10.0,4499.0,Walk-In Customer,karachi_sales.csv,44990.0
+ORD-1095,2026-03-30,Lahore,Water Bottle 1L,Lifestyle,10.0,1299.0,Walk-In Customer,lahore_sales.csv,12990.0
+ORD-2038,2026-03-30,Karachi,Standing Desk,Furniture,3.0,32999.0,Bright School,karachi_sales.csv,98997.0
+ORD-1112,2026-03-30,Lahore,Standing Desk,Furniture,2.0,32999.0,City Mart,lahore_sales.csv,65998.0
+ORD-1063,2026-03-31,Lahore,Notebook A5,Stationery,7.0,350.0,Tech Solutions Ltd,lahore_sales.csv,2450.0
+ORD-1045,2026-03-31,Lahore,Wireless Mouse,Electronics,11.0,2499.0,Ahmed Traders,lahore_sales.csv,27489.0
+ORD-1043,2026-03-31,Lahore,Standing Desk,Furniture,7.0,32999.0,Bright School,lahore_sales.csv,230993.0
+ORD-3022,2026-03-31,Islamabad,Office Chair,Furniture,11.0,18999.0,Ahmed Traders,islamabad_sales.xlsx,208989.0
+ORD-1040,2026-04-01,Lahore,Office Chair,Furniture,9.0,18999.0,Ahmed Traders,lahore_sales.csv,170991.0
+ORD-3012,2026-04-01,Islamabad,Notebook A5,Stationery,5.0,350.0,Green Grocers,islamabad_sales.xlsx,1750.0
+ORD-1019,2026-04-01,Lahore,Water Bottle 1L,Lifestyle,4.0,1299.0,Ahmed Traders,lahore_sales.csv,5196.0
+ORD-3077,2026-04-02,Islamabad,Backpack,Lifestyle,8.0,4499.0,Bright School,islamabad_sales.xlsx,35992.0
+ORD-3067,2026-04-03,Islamabad,Laptop Stand,Electronics,3.0,3499.0,Tech Solutions Ltd,islamabad_sales.xlsx,10497.0
+ORD-2021,2026-04-04,Karachi,Wireless Mouse,Electronics,1.0,2499.0,Bright School,karachi_sales.csv,2499.0
+ORD-3025,2026-04-04,Islamabad,Standing Desk,Furniture,3.0,32999.0,Hotel Pearl,islamabad_sales.xlsx,98997.0
+ORD-2037,2026-04-04,Karachi,Desk Organizer,Office Supplies,9.0,1799.0,Green Grocers,karachi_sales.csv,16191.0
+ORD-3055,2026-04-05,Islamabad,Notebook A5,Stationery,11.0,350.0,City Mart,islamabad_sales.xlsx,3850.0
+ORD-2032,2026-04-05,Karachi,Backpack,Lifestyle,3.0,4499.0,Tech Solutions Ltd,karachi_sales.csv,13497.0
+ORD-3024,2026-04-06,Islamabad,Standing Desk,Furniture,10.0,32999.0,City Mart,islamabad_sales.xlsx,329990.0
+ORD-2067,2026-04-06,Karachi,Notebook A5,Stationery,10.0,350.0,Hotel Pearl,karachi_sales.csv,3500.0
+ORD-3007,2026-04-06,Islamabad,Laptop Stand,Electronics,10.0,3499.0,Metro Pharmacy,islamabad_sales.xlsx,34990.0
+ORD-1089,2026-04-09,Lahore,Standing Desk,Furniture,1.0,32999.0,Tech Solutions Ltd,lahore_sales.csv,32999.0
+ORD-2109,2026-04-09,Karachi,Backpack,Lifestyle,5.0,4499.0,Hotel Pearl,karachi_sales.csv,22495.0
+ORD-2075,2026-04-10,Karachi,Usb-C Cable,Electronics,8.0,899.0,Hotel Pearl,karachi_sales.csv,7192.0
+ORD-2082,2026-04-10,Karachi,Backpack,Lifestyle,10.0,4499.0,Bright School,karachi_sales.csv,44990.0
+ORD-3082,2026-04-10,Islamabad,Wireless Mouse,Electronics,4.0,2499.0,Walk-In Customer,islamabad_sales.xlsx,9996.0
+ORD-1018,2026-04-11,Lahore,Usb-C Cable,Electronics,5.0,899.0,Walk-In Customer,lahore_sales.csv,4495.0
+ORD-2026,2026-04-12,Karachi,Backpack,Lifestyle,1.0,4499.0,Ahmed Traders,karachi_sales.csv,4499.0
+ORD-3049,2026-04-12,Islamabad,Office Chair,Furniture,2.0,18999.0,Walk-In Customer,islamabad_sales.xlsx,37998.0
+ORD-2028,2026-04-14,Karachi,Wireless Mouse,Electronics,10.0,2499.0,City Mart,karachi_sales.csv,24990.0
+ORD-1126,2026-04-15,Lahore,Desk Organizer,Office Supplies,6.0,1799.0,Ahmed Traders,lahore_sales.csv,10794.0
+ORD-3021,2026-04-15,Islamabad,Standing Desk,Furniture,3.0,32999.0,Ahmed Traders,islamabad_sales.xlsx,98997.0
+ORD-1088,2026-04-15,Lahore,Notebook A5,Stationery,4.0,350.0,City Mart,lahore_sales.csv,1400.0
+ORD-3016,2026-04-16,Islamabad,Backpack,Lifestyle,1.0,4499.0,Green Grocers,islamabad_sales.xlsx,4499.0
+ORD-1102,2026-04-16,Lahore,Usb-C Cable,Electronics,11.0,899.0,City Mart,lahore_sales.csv,9889.0
+ORD-2106,2026-04-16,Karachi,Office Chair,Furniture,8.0,18999.0,Ahmed Traders,karachi_sales.csv,151992.0
+ORD-1120,2026-04-16,Lahore,Usb-C Cable,Electronics,4.0,899.0,Ahmed Traders,lahore_sales.csv,3596.0
+ORD-2018,2026-04-17,Karachi,Desk Organizer,Office Supplies,2.0,1799.0,City Mart,karachi_sales.csv,3598.0
+ORD-2008,2026-04-17,Karachi,Laptop Stand,Electronics,2.0,3499.0,Tech Solutions Ltd,karachi_sales.csv,6998.0
+ORD-1130,2026-04-17,Lahore,Office Chair,Furniture,1.0,18999.0,Bright School,lahore_sales.csv,18999.0
+ORD-3048,2026-04-18,Islamabad,Backpack,Lifestyle,3.0,4499.0,Tech Solutions Ltd,islamabad_sales.xlsx,13497.0
+ORD-2040,2026-04-18,Karachi,Office Chair,Furniture,11.0,18999.0,Green Grocers,karachi_sales.csv,208989.0
+ORD-1053,2026-04-20,Lahore,Notebook A5,Stationery,4.0,350.0,Green Grocers,lahore_sales.csv,1400.0
+ORD-3041,2026-04-20,Islamabad,Backpack,Lifestyle,9.0,4499.0,Walk-In Customer,islamabad_sales.xlsx,40491.0
+ORD-1129,2026-04-21,Lahore,Desk Organizer,Office Supplies,11.0,1799.0,Hotel Pearl,lahore_sales.csv,19789.0
+ORD-2087,2026-04-21,Karachi,Ballpoint Pen (Pack Of 10),Stationery,1.0,499.0,Metro Pharmacy,karachi_sales.csv,499.0
+ORD-2022,2026-04-21,Karachi,Water Bottle 1L,Lifestyle,8.0,1299.0,Green Grocers,karachi_sales.csv,10392.0
+ORD-3060,2026-04-22,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,1.0,499.0,Tech Solutions Ltd,islamabad_sales.xlsx,499.0
+ORD-1100,2026-04-23,Lahore,Usb-C Cable,Electronics,3.0,899.0,Hotel Pearl,lahore_sales.csv,2697.0
+ORD-3071,2026-04-23,Islamabad,Office Chair,Furniture,6.0,18999.0,Ahmed Traders,islamabad_sales.xlsx,113994.0
+ORD-3031,2026-04-24,Islamabad,Office Chair,Furniture,5.0,18999.0,Walk-In Customer,islamabad_sales.xlsx,94995.0
+ORD-3032,2026-04-24,Islamabad,Laptop Stand,Electronics,2.0,3499.0,Tech Solutions Ltd,islamabad_sales.xlsx,6998.0
+ORD-1052,2026-04-24,Lahore,Usb-C Cable,Electronics,5.0,899.0,Metro Pharmacy,lahore_sales.csv,4495.0
+ORD-1105,2026-04-24,Lahore,Standing Desk,Furniture,1.0,32999.0,Tech Solutions Ltd,lahore_sales.csv,32999.0
+ORD-2063,2026-04-25,Karachi,Usb-C Cable,Electronics,2.0,899.0,Hotel Pearl,karachi_sales.csv,1798.0
+ORD-2102,2026-04-25,Karachi,Standing Desk,Furniture,1.0,32999.0,Ahmed Traders,karachi_sales.csv,32999.0
+ORD-3056,2026-04-25,Islamabad,Wireless Mouse,Electronics,6.0,2499.0,Hotel Pearl,islamabad_sales.xlsx,14994.0
+ORD-3095,2026-04-25,Islamabad,Office Chair,Furniture,6.0,18999.0,Tech Solutions Ltd,islamabad_sales.xlsx,113994.0
+ORD-1104,2026-04-27,Lahore,Wireless Mouse,Electronics,3.0,2499.0,Metro Pharmacy,lahore_sales.csv,7497.0
+ORD-3081,2026-04-27,Islamabad,Wireless Mouse,Electronics,2.0,2499.0,Walk-In Customer,islamabad_sales.xlsx,4998.0
+ORD-3084,2026-04-28,Islamabad,Laptop Stand,Electronics,10.0,3499.0,Bright School,islamabad_sales.xlsx,34990.0
+ORD-2091,2026-04-28,Karachi,Ballpoint Pen (Pack Of 10),Stationery,2.0,499.0,Tech Solutions Ltd,karachi_sales.csv,998.0
+ORD-3065,2026-04-28,Islamabad,Notebook A5,Stationery,7.0,350.0,City Mart,islamabad_sales.xlsx,2450.0
+ORD-1115,2026-04-29,Lahore,Desk Organizer,Office Supplies,8.0,1799.0,Hotel Pearl,lahore_sales.csv,14392.0
+ORD-2050,2026-04-29,Karachi,Water Bottle 1L,Lifestyle,7.0,1299.0,Ahmed Traders,karachi_sales.csv,9093.0
+ORD-1097,2026-04-30,Lahore,Laptop Stand,Electronics,9.0,3499.0,Walk-In Customer,lahore_sales.csv,31491.0
+ORD-1022,2026-04-30,Lahore,Notebook A5,Stationery,10.0,350.0,Tech Solutions Ltd,lahore_sales.csv,3500.0
+ORD-1016,2026-04-30,Lahore,Standing Desk,Furniture,6.0,32999.0,Ahmed Traders,lahore_sales.csv,197994.0
+ORD-2056,2026-05-01,Karachi,Office Chair,Furniture,10.0,18999.0,City Mart,karachi_sales.csv,189990.0
+ORD-1117,2026-05-02,Lahore,Wireless Mouse,Electronics,1.0,2499.0,Green Grocers,lahore_sales.csv,2499.0
+ORD-2031,2026-05-03,Karachi,Water Bottle 1L,Lifestyle,3.0,1299.0,Ahmed Traders,karachi_sales.csv,3897.0
+ORD-2108,2026-05-04,Karachi,Water Bottle 1L,Lifestyle,2.0,1299.0,Tech Solutions Ltd,karachi_sales.csv,2598.0
+ORD-1051,2026-05-04,Lahore,Standing Desk,Furniture,7.0,32999.0,Bright School,lahore_sales.csv,230993.0
+ORD-3009,2026-05-05,Islamabad,Office Chair,Furniture,4.0,18999.0,Bright School,islamabad_sales.xlsx,75996.0
+ORD-3043,2026-05-05,Islamabad,Backpack,Lifestyle,5.0,4499.0,Tech Solutions Ltd,islamabad_sales.xlsx,22495.0
+ORD-1064,2026-05-06,Lahore,Backpack,Lifestyle,6.0,4499.0,Metro Pharmacy,lahore_sales.csv,26994.0
+ORD-1035,2026-05-06,Lahore,Water Bottle 1L,Lifestyle,3.0,1299.0,Hotel Pearl,lahore_sales.csv,3897.0
+ORD-1044,2026-05-06,Lahore,Notebook A5,Stationery,11.0,350.0,Green Grocers,lahore_sales.csv,3850.0
+ORD-1083,2026-05-07,Lahore,Usb-C Cable,Electronics,3.0,899.0,Walk-In Customer,lahore_sales.csv,2697.0
+ORD-3054,2026-05-07,Islamabad,Notebook A5,Stationery,1.0,350.0,Bright School,islamabad_sales.xlsx,350.0
+ORD-3057,2026-05-09,Islamabad,Water Bottle 1L,Lifestyle,3.0,1299.0,Hotel Pearl,islamabad_sales.xlsx,3897.0
+ORD-2017,2026-05-10,Karachi,Backpack,Lifestyle,1.0,4499.0,City Mart,karachi_sales.csv,4499.0
+ORD-2047,2026-05-10,Karachi,Notebook A5,Stationery,2.0,350.0,Hotel Pearl,karachi_sales.csv,700.0
+ORD-1096,2026-05-10,Lahore,Laptop Stand,Electronics,2.0,3499.0,Ahmed Traders,lahore_sales.csv,6998.0
+ORD-1037,2026-05-10,Lahore,Water Bottle 1L,Lifestyle,9.0,1299.0,City Mart,lahore_sales.csv,11691.0
+ORD-1072,2026-05-10,Lahore,Usb-C Cable,Electronics,1.0,899.0,Metro Pharmacy,lahore_sales.csv,899.0
+ORD-3068,2026-05-10,Islamabad,Backpack,Lifestyle,3.0,4499.0,Metro Pharmacy,islamabad_sales.xlsx,13497.0
+ORD-2094,2026-05-10,Karachi,Water Bottle 1L,Lifestyle,11.0,1299.0,Tech Solutions Ltd,karachi_sales.csv,14289.0
+ORD-1085,2026-05-10,Lahore,Office Chair,Furniture,2.0,18999.0,Tech Solutions Ltd,lahore_sales.csv,37998.0
+ORD-1034,2026-05-11,Lahore,Desk Organizer,Office Supplies,4.0,1799.0,Ahmed Traders,lahore_sales.csv,7196.0
+ORD-2033,2026-05-11,Karachi,Laptop Stand,Electronics,5.0,3499.0,Hotel Pearl,karachi_sales.csv,17495.0
+ORD-2113,2026-05-11,Karachi,Office Chair,Furniture,5.0,18999.0,Bright School,karachi_sales.csv,94995.0
+ORD-2001,2026-05-11,Karachi,Desk Organizer,Office Supplies,1.0,1799.0,Metro Pharmacy,karachi_sales.csv,1799.0
+ORD-3078,2026-05-12,Islamabad,Desk Organizer,Office Supplies,7.0,1799.0,Green Grocers,islamabad_sales.xlsx,12593.0
+ORD-2057,2026-05-12,Karachi,Laptop Stand,Electronics,3.0,3499.0,Ahmed Traders,karachi_sales.csv,10497.0
+ORD-2080,2026-05-12,Karachi,Backpack,Lifestyle,7.0,4499.0,Hotel Pearl,karachi_sales.csv,31493.0
+ORD-2051,2026-05-12,Karachi,Water Bottle 1L,Lifestyle,11.0,1299.0,Tech Solutions Ltd,karachi_sales.csv,14289.0
+ORD-2077,2026-05-13,Karachi,Laptop Stand,Electronics,6.0,3499.0,Hotel Pearl,karachi_sales.csv,20994.0
+ORD-1075,2026-05-13,Lahore,Office Chair,Furniture,11.0,18999.0,Tech Solutions Ltd,lahore_sales.csv,208989.0
+ORD-2059,2026-05-13,Karachi,Wireless Mouse,Electronics,8.0,2499.0,Tech Solutions Ltd,karachi_sales.csv,19992.0
+ORD-3092,2026-05-13,Islamabad,Office Chair,Furniture,8.0,18999.0,City Mart,islamabad_sales.xlsx,151992.0
+ORD-3094,2026-05-15,Islamabad,Standing Desk,Furniture,9.0,32999.0,Hotel Pearl,islamabad_sales.xlsx,296991.0
+ORD-1107,2026-05-17,Lahore,Standing Desk,Furniture,1.0,32999.0,Walk-In Customer,lahore_sales.csv,32999.0
+ORD-1094,2026-05-17,Lahore,Notebook A5,Stationery,5.0,350.0,Metro Pharmacy,lahore_sales.csv,1750.0
+ORD-2062,2026-05-18,Karachi,Ballpoint Pen (Pack Of 10),Stationery,11.0,499.0,Bright School,karachi_sales.csv,5489.0
+ORD-2034,2026-05-18,Karachi,Backpack,Lifestyle,2.0,4499.0,Green Grocers,karachi_sales.csv,8998.0
+ORD-3064,2026-05-18,Islamabad,Usb-C Cable,Electronics,10.0,899.0,Tech Solutions Ltd,islamabad_sales.xlsx,8990.0
+ORD-1067,2026-05-18,Lahore,Backpack,Lifestyle,11.0,4499.0,Tech Solutions Ltd,lahore_sales.csv,49489.0
+ORD-1033,2026-05-19,Lahore,Wireless Mouse,Electronics,2.0,2499.0,Green Grocers,lahore_sales.csv,4998.0
+ORD-3008,2026-05-19,Islamabad,Office Chair,Furniture,6.0,18999.0,Bright School,islamabad_sales.xlsx,113994.0
+ORD-2054,2026-05-20,Karachi,Notebook A5,Stationery,3.0,350.0,Green Grocers,karachi_sales.csv,1050.0
+ORD-1138,2026-05-21,Lahore,Wireless Mouse,Electronics,2.0,2499.0,Walk-In Customer,lahore_sales.csv,4998.0
+ORD-2010,2026-05-21,Karachi,Desk Organizer,Office Supplies,11.0,1799.0,Hotel Pearl,karachi_sales.csv,19789.0
+ORD-2086,2026-05-21,Karachi,Notebook A5,Stationery,9.0,350.0,Walk-In Customer,karachi_sales.csv,3150.0
+ORD-3072,2026-05-21,Islamabad,Laptop Stand,Electronics,4.0,3499.0,Hotel Pearl,islamabad_sales.xlsx,13996.0
+ORD-1070,2026-05-21,Lahore,Ballpoint Pen (Pack Of 10),Stationery,2.0,499.0,Hotel Pearl,lahore_sales.csv,998.0
+ORD-2045,2026-05-22,Karachi,Water Bottle 1L,Lifestyle,1.0,1299.0,Walk-In Customer,karachi_sales.csv,1299.0
+ORD-1109,2026-05-22,Lahore,Ballpoint Pen (Pack Of 10),Stationery,10.0,499.0,Walk-In Customer,lahore_sales.csv,4990.0
+ORD-1020,2026-05-22,Lahore,Ballpoint Pen (Pack Of 10),Stationery,1.0,499.0,Green Grocers,lahore_sales.csv,499.0
+ORD-1121,2026-05-23,Lahore,Ballpoint Pen (Pack Of 10),Stationery,11.0,499.0,Bright School,lahore_sales.csv,5489.0
+ORD-1073,2026-05-23,Lahore,Ballpoint Pen (Pack Of 10),Stationery,4.0,499.0,Metro Pharmacy,lahore_sales.csv,1996.0
+ORD-2012,2026-05-24,Karachi,Ballpoint Pen (Pack Of 10),Stationery,10.0,499.0,Bright School,karachi_sales.csv,4990.0
+ORD-2065,2026-05-24,Karachi,Office Chair,Furniture,10.0,18999.0,Hotel Pearl,karachi_sales.csv,189990.0
+ORD-2036,2026-05-24,Karachi,Water Bottle 1L,Lifestyle,9.0,1299.0,Hotel Pearl,karachi_sales.csv,11691.0
+ORD-3059,2026-05-25,Islamabad,Wireless Mouse,Electronics,6.0,2499.0,Ahmed Traders,islamabad_sales.xlsx,14994.0
+ORD-2006,2026-05-25,Karachi,Laptop Stand,Electronics,9.0,3499.0,Walk-In Customer,karachi_sales.csv,31491.0
+ORD-1087,2026-05-26,Lahore,Wireless Mouse,Electronics,6.0,2499.0,Hotel Pearl,lahore_sales.csv,14994.0
+ORD-3079,2026-05-26,Islamabad,Standing Desk,Furniture,5.0,32999.0,Metro Pharmacy,islamabad_sales.xlsx,164995.0
+ORD-1026,2026-05-27,Lahore,Office Chair,Furniture,2.0,18999.0,Bright School,lahore_sales.csv,37998.0
+ORD-2061,2026-05-28,Karachi,Ballpoint Pen (Pack Of 10),Stationery,11.0,499.0,Hotel Pearl,karachi_sales.csv,5489.0
+ORD-3091,2026-05-28,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,5.0,499.0,Green Grocers,islamabad_sales.xlsx,2495.0
+ORD-1009,2026-05-28,Lahore,Laptop Stand,Electronics,6.0,3499.0,Ahmed Traders,lahore_sales.csv,20994.0
+ORD-2114,2026-05-29,Karachi,Wireless Mouse,Electronics,11.0,2499.0,Tech Solutions Ltd,karachi_sales.csv,27489.0
+ORD-2043,2026-06-02,Karachi,Standing Desk,Furniture,11.0,32999.0,Metro Pharmacy,karachi_sales.csv,362989.0
+ORD-2095,2026-06-02,Karachi,Desk Organizer,Office Supplies,9.0,1799.0,Hotel Pearl,karachi_sales.csv,16191.0
+ORD-3023,2026-06-02,Islamabad,Usb-C Cable,Electronics,5.0,899.0,Tech Solutions Ltd,islamabad_sales.xlsx,4495.0
+ORD-3010,2026-06-03,Islamabad,Usb-C Cable,Electronics,11.0,899.0,Hotel Pearl,islamabad_sales.xlsx,9889.0
+ORD-2100,2026-06-03,Karachi,Laptop Stand,Electronics,7.0,3499.0,Ahmed Traders,karachi_sales.csv,24493.0
+ORD-3018,2026-06-03,Islamabad,Standing Desk,Furniture,7.0,32999.0,City Mart,islamabad_sales.xlsx,230993.0
+ORD-1006,2026-06-03,Lahore,Water Bottle 1L,Lifestyle,11.0,1299.0,City Mart,karachi_sales.csv,14289.0
+ORD-1092,2026-06-04,Lahore,Water Bottle 1L,Lifestyle,8.0,1299.0,Bright School,lahore_sales.csv,10392.0
+ORD-1011,2026-06-04,Lahore,Desk Organizer,Office Supplies,9.0,1799.0,Ahmed Traders,lahore_sales.csv,16191.0
+ORD-3074,2026-06-06,Islamabad,Laptop Stand,Electronics,10.0,3499.0,Metro Pharmacy,islamabad_sales.xlsx,34990.0
+ORD-3001,2026-06-08,Islamabad,Standing Desk,Furniture,6.0,32999.0,Hotel Pearl,islamabad_sales.xlsx,197994.0
+ORD-3061,2026-06-08,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,9.0,499.0,Metro Pharmacy,islamabad_sales.xlsx,4491.0
+ORD-2101,2026-06-08,Karachi,Usb-C Cable,Electronics,1.0,899.0,Ahmed Traders,karachi_sales.csv,899.0
+ORD-2060,2026-06-11,Karachi,Usb-C Cable,Electronics,9.0,899.0,Hotel Pearl,karachi_sales.csv,8091.0
+ORD-1080,2026-06-12,Lahore,Office Chair,Furniture,9.0,18999.0,Green Grocers,lahore_sales.csv,170991.0
+ORD-3066,2026-06-12,Islamabad,Usb-C Cable,Electronics,8.0,899.0,City Mart,islamabad_sales.xlsx,7192.0
+ORD-1039,2026-06-12,Lahore,Laptop Stand,Electronics,11.0,3499.0,Metro Pharmacy,lahore_sales.csv,38489.0
+ORD-3014,2026-06-13,Islamabad,Backpack,Lifestyle,9.0,4499.0,Walk-In Customer,islamabad_sales.xlsx,40491.0
+ORD-1062,2026-06-13,Lahore,Standing Desk,Furniture,4.0,32999.0,Metro Pharmacy,lahore_sales.csv,131996.0
+ORD-2035,2026-06-15,Karachi,Notebook A5,Stationery,10.0,350.0,Metro Pharmacy,karachi_sales.csv,3500.0
+ORD-1013,2026-06-15,Lahore,Standing Desk,Furniture,11.0,32999.0,Metro Pharmacy,lahore_sales.csv,362989.0
+ORD-2053,2026-06-15,Karachi,Standing Desk,Furniture,11.0,32999.0,Green Grocers,karachi_sales.csv,362989.0
+ORD-3030,2026-06-15,Islamabad,Wireless Mouse,Electronics,1.0,2499.0,Bright School,islamabad_sales.xlsx,2499.0
+ORD-1124,2026-06-16,Lahore,Ballpoint Pen (Pack Of 10),Stationery,11.0,499.0,City Mart,lahore_sales.csv,5489.0
+ORD-3042,2026-06-16,Islamabad,Backpack,Lifestyle,9.0,4499.0,Tech Solutions Ltd,islamabad_sales.xlsx,40491.0
+ORD-2042,2026-06-17,Karachi,Standing Desk,Furniture,8.0,32999.0,Green Grocers,karachi_sales.csv,263992.0
+ORD-2013,2026-06-17,Karachi,Laptop Stand,Electronics,8.0,3499.0,Tech Solutions Ltd,karachi_sales.csv,27992.0
+ORD-3003,2026-06-17,Islamabad,Ballpoint Pen (Pack Of 10),Stationery,11.0,499.0,Ahmed Traders,islamabad_sales.xlsx,5489.0
+ORD-2084,2026-06-18,Karachi,Ballpoint Pen (Pack Of 10),Stationery,2.0,499.0,Walk-In Customer,karachi_sales.csv,998.0
+ORD-2074,2026-06-18,Karachi,Notebook A5,Stationery,2.0,350.0,Green Grocers,karachi_sales.csv,700.0
+ORD-1041,2026-06-18,Lahore,Usb-C Cable,Electronics,4.0,899.0,Bright School,lahore_sales.csv,3596.0
+ORD-2014,2026-06-20,Karachi,Wireless Mouse,Electronics,4.0,2499.0,Bright School,karachi_sales.csv,9996.0
+ORD-2083,2026-06-20,Karachi,Water Bottle 1L,Lifestyle,5.0,1299.0,Hotel Pearl,karachi_sales.csv,6495.0
+ORD-2096,2026-06-21,Karachi,Desk Organizer,Office Supplies,7.0,1799.0,Metro Pharmacy,karachi_sales.csv,12593.0
+ORD-2003,2026-06-22,Karachi,Ballpoint Pen (Pack Of 10),Stationery,6.0,499.0,Green Grocers,karachi_sales.csv,2994.0
+ORD-1134,2026-06-22,Lahore,Desk Organizer,Office Supplies,2.0,1799.0,Tech Solutions Ltd,lahore_sales.csv,3598.0
+ORD-1055,2026-06-22,Lahore,Ballpoint Pen (Pack Of 10),Stationery,6.0,499.0,Bright School,lahore_sales.csv,2994.0
+ORD-2004,2026-06-22,Karachi,Usb-C Cable,Electronics,11.0,899.0,City Mart,karachi_sales.csv,9889.0
+ORD-1060,2026-06-23,Lahore,Office Chair,Furniture,11.0,18999.0,Ahmed Traders,lahore_sales.csv,208989.0
+ORD-3083,2026-06-23,Islamabad,Laptop Stand,Electronics,7.0,3499.0,Hotel Pearl,islamabad_sales.xlsx,24493.0
+ORD-2071,2026-06-23,Karachi,Standing Desk,Furniture,6.0,32999.0,Tech Solutions Ltd,karachi_sales.csv,197994.0
+ORD-3070,2026-06-23,Islamabad,Wireless Mouse,Electronics,10.0,2499.0,Tech Solutions Ltd,islamabad_sales.xlsx,24990.0
+ORD-1068,2026-06-24,Lahore,Notebook A5,Stationery,11.0,350.0,Hotel Pearl,lahore_sales.csv,3850.0
+ORD-3093,2026-06-24,Islamabad,Standing Desk,Furniture,5.0,32999.0,City Mart,islamabad_sales.xlsx,164995.0
+ORD-3086,2026-06-24,Islamabad,Water Bottle 1L,Lifestyle,3.0,1299.0,Metro Pharmacy,islamabad_sales.xlsx,3897.0
+ORD-2117,2026-06-24,Karachi,Desk Organizer,Office Supplies,6.0,1799.0,Walk-In Customer,karachi_sales.csv,10794.0
+ORD-1001,2026-06-26,Lahore,Wireless Mouse,Electronics,4.0,2499.0,Walk-In Customer,karachi_sales.csv,9996.0
+ORD-3058,2026-06-26,Islamabad,Standing Desk,Furniture,8.0,32999.0,Bright School,islamabad_sales.xlsx,263992.0
+ORD-2092,2026-06-27,Karachi,Office Chair,Furniture,8.0,18999.0,Metro Pharmacy,karachi_sales.csv,151992.0
+ORD-3063,2026-06-27,Islamabad,Backpack,Lifestyle,8.0,4499.0,Tech Solutions Ltd,islamabad_sales.xlsx,35992.0
+ORD-3088,2026-06-27,Islamabad,Office Chair,Furniture,1.0,18999.0,Walk-In Customer,islamabad_sales.xlsx,18999.0
+ORD-1125,2026-06-28,Lahore,Water Bottle 1L,Lifestyle,6.0,1299.0,Metro Pharmacy,lahore_sales.csv,7794.0
+ORD-1005,2026-06-28,Lahore,Ballpoint Pen (Pack Of 10),Stationery,5.0,499.0,Green Grocers,karachi_sales.csv,2495.0
+ORD-2011,2026-06-29,Karachi,Backpack,Lifestyle,1.0,4499.0,Hotel Pearl,karachi_sales.csv,4499.0
+ORD-3029,2026-06-29,Islamabad,Notebook A5,Stationery,11.0,350.0,Walk-In Customer,islamabad_sales.xlsx,3850.0
+ORD-1021,2026-06-29,Lahore,Desk Organizer,Office Supplies,5.0,1799.0,Walk-In Customer,lahore_sales.csv,8995.0

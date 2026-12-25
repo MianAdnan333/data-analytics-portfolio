@@ -1,0 +1,37 @@
+{
+  "files_read": [
+    "islamabad_sales.xlsx",
+    "karachi_sales.csv",
+    "lahore_sales.csv"
+  ],
+  "cleaning_log": {
+    "rows_before": 368,
+    "rows_with_unparseable_date_removed": 0,
+    "rows_missing_quantity_or_price_removed": 5,
+    "rows_with_non_positive_values_removed": 0,
+    "duplicate_order_ids_removed": 5,
+    "rows_after": 358
+  },
+  "findings": {
+    "total_orders": 358,
+    "total_revenue": 16221938.0,
+    "period_start": "2026-01-01",
+    "period_end": "2026-06-29",
+    "revenue_by_branch": {
+      "Lahore": 6185498.0,
+      "Karachi": 5039260.0,
+      "Islamabad": 4997180.0
+    },
+    "revenue_by_category": {
+      "Furniture": 13288487.0,
+      "Electronics": 1282545.0,
+      "Lifestyle": 1085081.0,
+      "Office Supplies": 368795.0,
+      "Stationery": 197030.0
+    },
+    "top_product": {
+      "product": "Standing Desk",
+      "revenue": 8348747.0
+    }
+  }
+}

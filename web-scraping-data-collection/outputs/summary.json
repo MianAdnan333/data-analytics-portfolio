@@ -1,0 +1,43 @@
+{
+  "cleaning": {
+    "records_scraped": 100,
+    "invalid_records_removed": 0,
+    "duplicate_records_removed": 0,
+    "records_after_cleaning": 100
+  },
+  "findings": {
+    "books_collected": 100,
+    "price_min_gbp": 10.16,
+    "price_max_gbp": 58.11,
+    "price_mean_gbp": 34.56,
+    "price_median_gbp": 34.78,
+    "average_rating_stars": 2.93,
+    "in_stock": 100,
+    "most_expensive_book": {
+      "title": "The Death of Humanity: and the Case for Life",
+      "price_gbp": 58.11
+    },
+    "books_and_avg_price_by_rating": {
+      "1": {
+        "books": 22,
+        "avg_price_gbp": 35.52
+      },
+      "2": {
+        "books": 19,
+        "avg_price_gbp": 35.91
+      },
+      "3": {
+        "books": 22,
+        "avg_price_gbp": 36.84
+      },
+      "4": {
+        "books": 18,
+        "avg_price_gbp": 33.98
+      },
+      "5": {
+        "books": 19,
+        "avg_price_gbp": 30.01
+      }
+    }
+  }
+}

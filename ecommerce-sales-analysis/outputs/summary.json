@@ -1,0 +1,40 @@
+{
+  "cleaning": {
+    "rows_before": 541909,
+    "cancelled_rows_removed": 9288,
+    "non_positive_qty_or_price_removed": 2517,
+    "missing_description_removed": 0,
+    "duplicate_rows_removed": 5226,
+    "rows_after": 524878,
+    "rows_missing_customer_id": 132186
+  },
+  "findings": {
+    "period_start": "2010-12-01",
+    "period_end": "2011-12-09",
+    "total_revenue_gbp": 10642110.8,
+    "total_orders": 19960,
+    "total_units_sold": 5572420,
+    "unique_products": 3922,
+    "countries_served": 38,
+    "uk_revenue_share_pct": 84.6,
+    "average_order_value_gbp": 533.17,
+    "best_complete_month": {
+      "month": "2011-11",
+      "revenue_gbp": 1503866.78
+    },
+    "top_product": {
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "revenue_gbp": 174156.54
+    },
+    "top_5_export_markets": {
+      "Netherlands": 285446.34,
+      "EIRE": 283140.52,
+      "Germany": 228678.4,
+      "France": 209625.37,
+      "Australia": 138453.81
+    },
+    "identified_customers": 4338,
+    "repeat_customers": 2845,
+    "repeat_customer_rate_pct": 65.6
+  }
+}

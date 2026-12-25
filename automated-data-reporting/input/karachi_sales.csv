@@ -1,0 +1,129 @@
+Order ID,Date,Store,Item Name,Department,Qty,Price,Client
+ORD-2001,11/05/2026,KARACHI,Desk Organizer,Office Supplies,1,1799,Metro Pharmacy
+ORD-2002,25/01/2026,KARACHI,Wireless Mouse,Electronics,4,2499,Hotel Pearl
+ORD-2003,22/06/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,6,499,Green Grocers
+ORD-2004,22/06/2026,KARACHI,USB-C Cable,Electronics,11,899,City Mart
+ORD-2005,31/01/2026,KARACHI,Water Bottle 1L,Lifestyle,9,1299,City Mart
+ORD-2006,25/05/2026,KARACHI,Laptop Stand,Electronics,9,3499,Walk-in Customer
+ORD-2007,15/03/2026,KARACHI,Laptop Stand,Electronics,6,3499,Hotel Pearl
+ORD-2008,17/04/2026,KARACHI,Laptop Stand,Electronics,2,3499,Tech Solutions Ltd
+ORD-2009,22/03/2026,KARACHI,Office Chair,Furniture,5,18999,Green Grocers
+ORD-2010,21/05/2026,KARACHI,Desk Organizer,Office Supplies,11,1799,Hotel Pearl
+ORD-2011,29/06/2026,KARACHI,Backpack,Lifestyle,1,4499,Hotel Pearl
+ORD-2012,24/05/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,10,499,Bright School
+ORD-2013,17/06/2026,KARACHI,Laptop Stand,Electronics,8,3499,Tech Solutions Ltd
+ORD-2014,20/06/2026,KARACHI,Wireless Mouse,Electronics,4,2499,Bright School
+ORD-2015,17/01/2026,KARACHI,Wireless Mouse,Electronics,9,2499,Green Grocers
+ORD-2016,15/02/2026,KARACHI,Notebook A5,Stationery,10,350,Walk-in Customer
+ORD-2017,10/05/2026,KARACHI,Backpack,Lifestyle,1,4499,City Mart
+ORD-2018,17/04/2026,KARACHI,Desk Organizer,Office Supplies,2,1799,City Mart
+ORD-2019,10/01/2026,KARACHI,Water Bottle 1L,Lifestyle,8,1299,Green Grocers
+ORD-2020,18/01/2026,KARACHI,USB-C Cable,Electronics,11,899,Hotel Pearl
+ORD-2021,04/04/2026,KARACHI,Wireless Mouse,Electronics,1,2499,Bright School
+ORD-2022,21/04/2026,KARACHI,Water Bottle 1L,Lifestyle,8,1299,Green Grocers
+ORD-2023,31/01/2026,KARACHI,USB-C Cable,Electronics,2,899,Walk-in Customer
+ORD-2024,31/01/2026,KARACHI,Wireless Mouse,Electronics,8,2499,Green Grocers
+ORD-2025,24/01/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,7,499,City Mart
+ORD-2026,12/04/2026,KARACHI,Backpack,Lifestyle,1,4499,Ahmed Traders
+ORD-2027,02/01/2026,KARACHI,Office Chair,Furniture,8,18999,Walk-in Customer
+ORD-2028,14/04/2026,KARACHI,Wireless Mouse,Electronics,10,2499,City Mart
+ORD-2029,27/03/2026,KARACHI,Water Bottle 1L,Lifestyle,10,1299,Walk-in Customer
+ORD-2030,25/03/2026,KARACHI,Water Bottle 1L,Lifestyle,1,1299,Tech Solutions Ltd
+ORD-2031,03/05/2026,KARACHI,Water Bottle 1L,Lifestyle,3,1299,Ahmed Traders
+ORD-2032,05/04/2026,KARACHI,Backpack,Lifestyle,3,4499,Tech Solutions Ltd
+ORD-2033,11/05/2026,KARACHI,Laptop Stand,Electronics,5,3499,Hotel Pearl
+ORD-2034,18/05/2026,KARACHI,Backpack,Lifestyle,2,4499,Green Grocers
+ORD-2035,15/06/2026,KARACHI,Notebook A5,Stationery,10,350,Metro Pharmacy
+ORD-2036,24/05/2026,KARACHI,Water Bottle 1L,Lifestyle,9,1299,Hotel Pearl
+ORD-2037,04/04/2026,KARACHI,Desk Organizer,Office Supplies,9,1799,Green Grocers
+ORD-2038,30/03/2026,KARACHI,Standing Desk,Furniture,3,32999,Bright School
+ORD-2039,12/02/2026,KARACHI,Office Chair,Furniture,1,18999,Walk-in Customer
+ORD-2040,18/04/2026,KARACHI,Office Chair,Furniture,11,18999,Green Grocers
+ORD-2041,26/01/2026,KARACHI,Office Chair,Furniture,4,18999,City Mart
+ORD-2042,17/06/2026,KARACHI,Standing Desk,Furniture,8,32999,Green Grocers
+ORD-2043,02/06/2026,KARACHI,Standing Desk,Furniture,11,32999,Metro Pharmacy
+ORD-2044,22/01/2026,KARACHI,USB-C Cable,Electronics,1,899,City Mart
+ORD-2045,22/05/2026,KARACHI,Water Bottle 1L,Lifestyle,1,1299,Walk-in Customer
+ORD-2046,22/01/2026,KARACHI,Desk Organizer,Office Supplies,1,1799,Hotel Pearl
+ORD-2047,10/05/2026,KARACHI,Notebook A5,Stationery,2,350,Hotel Pearl
+ORD-2048,16/01/2026,KARACHI,Desk Organizer,Office Supplies,1,1799,Tech Solutions Ltd
+ORD-2049,29/03/2026,KARACHI,Backpack,Lifestyle,10,4499,Walk-in Customer
+ORD-2050,29/04/2026,KARACHI,Water Bottle 1L,Lifestyle,7,1299,Ahmed Traders
+ORD-2051,12/05/2026,KARACHI,Water Bottle 1L,Lifestyle,11,1299,Tech Solutions Ltd
+ORD-2052,17/03/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,9,499,Green Grocers
+ORD-2053,15/06/2026,KARACHI,Standing Desk,Furniture,11,32999,Green Grocers
+ORD-2054,20/05/2026,KARACHI,Notebook A5,Stationery,3,350,Green Grocers
+ORD-2055,07/02/2026,KARACHI,Office Chair,Furniture,4,18999,City Mart
+ORD-2056,01/05/2026,KARACHI,Office Chair,Furniture,10,18999,City Mart
+ORD-2057,12/05/2026,KARACHI,Laptop Stand,Electronics,3,3499,Ahmed Traders
+ORD-2058,02/03/2026,KARACHI,Laptop Stand,Electronics,1,3499,Hotel Pearl
+ORD-2059,13/05/2026,KARACHI,Wireless Mouse,Electronics,8,2499,Tech Solutions Ltd
+ORD-2060,11/06/2026,KARACHI,USB-C Cable,Electronics,9,899,Hotel Pearl
+ORD-2061,28/05/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,11,499,Hotel Pearl
+ORD-2062,18/05/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,11,499,Bright School
+ORD-2063,25/04/2026,KARACHI,USB-C Cable,Electronics,2,899,Hotel Pearl
+ORD-2064,18/02/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,9,499,Bright School
+ORD-2065,24/05/2026,KARACHI,Office Chair,Furniture,10,18999,Hotel Pearl
+ORD-2066,07/03/2026,KARACHI,Laptop Stand,Electronics,8,3499,Bright School
+ORD-2067,06/04/2026,KARACHI,Notebook A5,Stationery,10,350,Hotel Pearl
+ORD-2068,26/02/2026,KARACHI,Notebook A5,Stationery,10,350,Tech Solutions Ltd
+ORD-2069,26/02/2026,KARACHI,Desk Organizer,Office Supplies,5,1799,City Mart
+ORD-2070,29/01/2026,KARACHI,Notebook A5,Stationery,1,350,Metro Pharmacy
+ORD-2071,23/06/2026,KARACHI,Standing Desk,Furniture,6,32999,Tech Solutions Ltd
+ORD-2072,27/01/2026,KARACHI,Notebook A5,Stationery,3,350,Hotel Pearl
+ORD-2073,16/01/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,2,499,City Mart
+ORD-2074,18/06/2026,KARACHI,Notebook A5,Stationery,2,350,Green Grocers
+ORD-2075,10/04/2026,KARACHI,USB-C Cable,Electronics,8,899,Hotel Pearl
+ORD-2076,20/03/2026,KARACHI,Office Chair,Furniture,6,18999,Bright School
+ORD-2077,13/05/2026,KARACHI,Laptop Stand,Electronics,6,3499,Hotel Pearl
+ORD-2078,10/03/2026,KARACHI,Laptop Stand,Electronics,9,3499,Tech Solutions Ltd
+ORD-2079,24/01/2026,KARACHI,Standing Desk,Furniture,7,32999,Walk-in Customer
+ORD-2080,12/05/2026,KARACHI,Backpack,Lifestyle,7,4499,Hotel Pearl
+ORD-2081,01/02/2026,KARACHI,Office Chair,Furniture,1,18999,Metro Pharmacy
+ORD-2082,10/04/2026,KARACHI,Backpack,Lifestyle,10,4499,Bright School
+ORD-2083,20/06/2026,KARACHI,Water Bottle 1L,Lifestyle,5,1299,Hotel Pearl
+ORD-2084,18/06/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,2,499,Walk-in Customer
+ORD-2085,06/03/2026,KARACHI,Standing Desk,Furniture,9,32999,City Mart
+ORD-2086,21/05/2026,KARACHI,Notebook A5,Stationery,9,350,Walk-in Customer
+ORD-2087,21/04/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,1,499,Metro Pharmacy
+ORD-2088,28/03/2026,KARACHI,Desk Organizer,Office Supplies,3,1799,Hotel Pearl
+ORD-2089,26/01/2026,KARACHI,Backpack,Lifestyle,1,4499,Bright School
+ORD-2090,09/03/2026,KARACHI,Water Bottle 1L,Lifestyle,3,1299,Hotel Pearl
+ORD-2091,28/04/2026,KARACHI,Ballpoint Pen (Pack of 10),Stationery,2,499,Tech Solutions Ltd
+ORD-2092,27/06/2026,KARACHI,Office Chair,Furniture,8,18999,Metro Pharmacy
+ORD-2093,01/01/2026,KARACHI,Laptop Stand,Electronics,6,3499,City Mart
+ORD-2094,10/05/2026,KARACHI,Water Bottle 1L,Lifestyle,11,1299,Tech Solutions Ltd
+ORD-2095,02/06/2026,KARACHI,Desk Organizer,Office Supplies,9,1799,Hotel Pearl
+ORD-2096,21/06/2026,KARACHI,Desk Organizer,Office Supplies,7,1799,Metro Pharmacy
+ORD-2097,18/03/2026,KARACHI,Standing Desk,Furniture,6,32999,Green Grocers
+ORD-2098,22/01/2026,KARACHI,Office Chair,Furniture,1,18999,Green Grocers
+ORD-2099,18/02/2026,KARACHI,Wireless Mouse,Electronics,1,2499,Ahmed Traders
+ORD-2100,03/06/2026,KARACHI,Laptop Stand,Electronics,7,3499,Ahmed Traders
+ORD-2101,08/06/2026,KARACHI,USB-C Cable,Electronics,1,899,Ahmed Traders
+ORD-2102,25/04/2026,KARACHI,Standing Desk,Furniture,1,32999,Ahmed Traders
+ORD-2103,23/01/2026,KARACHI,Wireless Mouse,Electronics,3,2499,Metro Pharmacy
+ORD-2104,22/01/2026,KARACHI,Laptop Stand,Electronics,10,3499,Metro Pharmacy
+ORD-2105,28/03/2026,KARACHI,Desk Organizer,Office Supplies,6,1799,Metro Pharmacy
+ORD-2106,16/04/2026,KARACHI,Office Chair,Furniture,8,18999,Ahmed Traders
+ORD-2107,06/01/2026,KARACHI,Desk Organizer,Office Supplies,5,1799,Ahmed Traders
+ORD-2108,04/05/2026,KARACHI,Water Bottle 1L,Lifestyle,2,1299,Tech Solutions Ltd
+ORD-2109,09/04/2026,KARACHI,Backpack,Lifestyle,5,4499,Hotel Pearl
+ORD-2110,03/01/2026,KARACHI,USB-C Cable,Electronics,2,899,Tech Solutions Ltd
+ORD-2111,18/01/2026,KARACHI,Backpack,Lifestyle,9,4499,Green Grocers
+ORD-2112,23/03/2026,KARACHI,Office Chair,Furniture,3,18999,City Mart
+ORD-2113,11/05/2026,KARACHI,Office Chair,Furniture,5,18999,Bright School
+ORD-2114,29/05/2026,KARACHI,Wireless Mouse,Electronics,11,2499,Tech Solutions Ltd
+ORD-2115,19/03/2026,KARACHI,Office Chair,Furniture,7,18999,Ahmed Traders
+ORD-2116,23/02/2026,KARACHI,Standing Desk,Furniture,6,32999,Bright School
+ORD-2117,24/06/2026,KARACHI,Desk Organizer,Office Supplies,6,1799,Walk-in Customer
+ORD-2118,24/03/2026,KARACHI,Wireless Mouse,Electronics,9,2499,Ahmed Traders
+ORD-2119,26/02/2026,KARACHI,Desk Organizer,Office Supplies,3,1799,Green Grocers
+ORD-2120,21/03/2026,KARACHI,Backpack,Lifestyle,8,4499,Metro Pharmacy
+ORD-1001,26/06/2026,LAHORE,Wireless Mouse,Electronics,4,2499,Walk-in Customer
+ORD-1002,08/02/2026,LAHORE,Standing Desk,Furniture,6,32999,Bright School
+ORD-1003,19/02/2026,LAHORE,Office Chair,Furniture,8,18999,Metro Pharmacy
+ORD-1004,15/03/2026,LAHORE,Ballpoint Pen (Pack of 10),Stationery,6,499,Hotel Pearl
+ORD-1005,28/06/2026,LAHORE,Ballpoint Pen (Pack of 10),Stationery,5,499,Green Grocers
+ORD-1006,03/06/2026,LAHORE,Water Bottle 1L,Lifestyle,11,1299,City Mart
+ORD-1007,07/01/2026,LAHORE,Wireless Mouse,Electronics,2,2499,Metro Pharmacy
+ORD-1008,12/02/2026,LAHORE,Office Chair,Furniture,7,18999,Metro Pharmacy

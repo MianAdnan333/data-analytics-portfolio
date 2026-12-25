@@ -1,0 +1,20 @@
+{
+  "total_records": 1025,
+  "clean_records": 870,
+  "flagged_records": 155,
+  "flagged_rate_pct": 15.1,
+  "records_with_multiple_issues": 16,
+  "issues_by_type": {
+    "Amount mismatch (total != qty x price)": 49,
+    "Exact duplicate row": 42,
+    "Missing customer_id": 30,
+    "Missing payment_method": 15,
+    "Invalid quantity (<= 0)": 10,
+    "Invalid status": 8,
+    "Duplicate transaction_id": 8,
+    "Invalid currency": 6,
+    "Future-dated transaction": 5,
+    "Suspicious amount (per-product IQR outlier)": 1
+  },
+  "mismatch_value_at_risk_pkr": 1001184.46
+}

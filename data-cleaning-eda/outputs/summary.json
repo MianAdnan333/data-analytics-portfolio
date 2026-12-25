@@ -1,0 +1,53 @@
+{
+  "cleaning": {
+    "rows_before": 891,
+    "missing_before": {
+      "Age": 177,
+      "Cabin": 687,
+      "Embarked": 2
+    },
+    "duplicate_rows_removed": 0,
+    "rows_after": 891,
+    "missing_after": 0
+  },
+  "findings": {
+    "passengers": 891,
+    "overall_survival_rate_pct": 38.4,
+    "survival_by_class_pct": {
+      "1": 63.0,
+      "2": 47.3,
+      "3": 24.2
+    },
+    "survival_by_sex_pct": {
+      "female": 74.2,
+      "male": 18.9
+    },
+    "survival_by_age_group_pct": {
+      "Child (0-12)": 58.0,
+      "Teen (13-18)": 42.9,
+      "Adult (19-35)": 35.8,
+      "Middle-aged (36-55)": 38.4,
+      "Senior (56+)": 30.0
+    },
+    "survival_alone_vs_family_pct": {
+      "alone": 30.4,
+      "with_family": 50.6
+    },
+    "median_age": 26.0,
+    "median_fare_by_class": {
+      "1": 60.29,
+      "2": 14.25,
+      "3": 8.05
+    },
+    "passengers_by_class": {
+      "1": 216,
+      "2": 184,
+      "3": 491
+    },
+    "passengers_by_embarked": {
+      "S": 646,
+      "C": 168,
+      "Q": 77
+    }
+  }
+}

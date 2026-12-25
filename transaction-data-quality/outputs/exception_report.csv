@@ -1,0 +1,156 @@
+transaction_id,transaction_date,customer_id,product,quantity,unit_price,total_amount,currency,payment_method,status,issues,issue_count
+TXN-100930,2026-06-19,CUST-0070,Desk Organizer,-1,1799.0,1799.0,PKR,Cash,Completed,Duplicate transaction_id; Invalid quantity (<= 0); Amount mismatch (total != qty x price),3
+TXN-100381,2026-06-24,,Ballpoint Pen (Pack of 10),0,499.0,4491.0,PKR,Easypaisa,Refunded,Missing customer_id; Invalid quantity (<= 0); Amount mismatch (total != qty x price),3
+TXN-100434,2026-06-05,CUST-0137,Desk Organizer,4,1799.0,6861.99,USD,Bank Transfer,Refunded,Duplicate transaction_id; Invalid currency; Amount mismatch (total != qty x price),3
+TXN-100568,2026-02-22,CUST-0093,Standing Desk,-3,32999.0,296991.0,PKR,Cash,Completed,Invalid quantity (<= 0); Amount mismatch (total != qty x price),2
+TXN-100572,2026-06-02,CUST-0103,USB-C Cable,-1,899.0,1798.0,PKR,Card,Pending,Invalid quantity (<= 0); Amount mismatch (total != qty x price),2
+TXN-100517,2026-05-09,CUST-0080,Backpack,-1,4499.0,21306.72,PKR,Bank Transfer,Completed,Invalid quantity (<= 0); Amount mismatch (total != qty x price),2
+TXN-100875,2026-04-14,CUST-0198,USB-C Cable,-1,899.0,6293.0,PKR,JazzCash,Completed,Invalid quantity (<= 0); Amount mismatch (total != qty x price),2
+TXN-100878,2026-04-02,CUST-0224,Standing Desk,-3,32999.0,32999.0,PKR,Bank Transfer,Pending,Invalid quantity (<= 0); Amount mismatch (total != qty x price),2
+TXN-100930,2026-06-19,,Desk Organizer,1,1799.0,1799.0,PKR,Cash,Completed,Duplicate transaction_id; Missing customer_id,2
+TXN-100263,2027-03-15,CUST-0221,Desk Organizer,2,1799.0,3598.0,PKR,JazzCash,Pending,Duplicate transaction_id; Future-dated transaction,2
+TXN-100056,2026-02-25,CUST-0239,Ballpoint Pen (Pack of 10),0,499.0,4491.0,PKR,Cash,Completed,Invalid quantity (<= 0); Amount mismatch (total != qty x price),2
+TXN-100996,2026-02-19,,Notebook A5,2,350.0,351.77,PKR,Card,Pending,Missing customer_id; Amount mismatch (total != qty x price),2
+TXN-100762,2026-04-27,CUST-0070,Wireless Mouse,9,2499.0,37858.91,PKR,Easypaisa,Completed,Amount mismatch (total != qty x price); Suspicious amount (per-product IQR outlier),2
+TXN-100817,2026-06-14,CUST-0176,USB-C Cable,0,899.0,2697.0,PKR,Bank Transfer,Completed,Invalid quantity (<= 0); Amount mismatch (total != qty x price),2
+TXN-100972,2026-02-14,CUST-0006,Office Chair,5,18999.0,48245.48,PKR,Easypaisa,Completed,Duplicate transaction_id; Amount mismatch (total != qty x price),2
+TXN-100285,2026-01-10,CUST-0106,Desk Organizer,0,1799.0,16191.0,PKR,JazzCash,Completed,Invalid quantity (<= 0); Amount mismatch (total != qty x price),2
+TXN-100105,2026-01-15,CUST-0144,USB-C Cable,5,899.0,4495.0,PKR,Bank Transfer,Refunded,Exact duplicate row,1
+TXN-100703,2026-04-25,CUST-0081,Standing Desk,3,32999.0,98997.0,PKR,Bank Transfer,Completed,Exact duplicate row,1
+TXN-100167,2026-03-16,,Wireless Mouse,3,2499.0,7497.0,PKR,Card,Completed,Missing customer_id,1
+TXN-100998,2026-03-28,CUST-0037,Office Chair,9,18999.0,242403.28,PKR,Easypaisa,Completed,Amount mismatch (total != qty x price),1
+TXN-100375,2027-03-15,CUST-0091,Office Chair,4,18999.0,75996.0,PKR,Cash,Pending,Future-dated transaction,1
+TXN-100819,2026-05-30,CUST-0211,Standing Desk,2,32999.0,65998.0,PKR,Easypaisa,Completed,Exact duplicate row,1
+TXN-100281,2026-03-12,CUST-0298,Backpack,9,4499.0,40491.0,PKR,,Completed,Missing payment_method,1
+TXN-100894,2026-01-25,,Backpack,4,4499.0,17996.0,PKR,Bank Transfer,Completed,Missing customer_id,1
+TXN-100126,2026-06-28,,Water Bottle 1L,5,1299.0,6495.0,PKR,Cash,Refunded,Missing customer_id,1
+TXN-100599,2026-03-09,CUST-0053,Water Bottle 1L,8,1299.0,10392.0,PKR,Cash,Completed,Exact duplicate row,1
+TXN-100720,2026-01-22,,Water Bottle 1L,1,1299.0,1299.0,PKR,Cash,Completed,Missing customer_id,1
+TXN-100548,2026-03-12,CUST-0186,Desk Organizer,7,1799.0,18595.17,PKR,Easypaisa,Pending,Amount mismatch (total != qty x price),1
+TXN-100319,2026-05-16,CUST-0113,USB-C Cable,5,899.0,4495.0,PKR,Easypaisa,Pending,Exact duplicate row,1
+TXN-100713,2026-02-22,CUST-0182,Standing Desk,5,32999.0,164995.0,PKR,,Completed,Missing payment_method,1
+TXN-100143,2026-03-11,CUST-0176,Wireless Mouse,7,2499.0,17493.0,PKR,JazzCash,Pending,Exact duplicate row,1
+TXN-100241,2026-01-08,CUST-0115,Ballpoint Pen (Pack of 10),8,499.0,3992.0,Rs,Cash,Pending,Invalid currency,1
+TXN-100243,2026-05-20,CUST-0133,Desk Organizer,3,1799.0,5397.0,PKR,Cash,Completed,Exact duplicate row,1
+TXN-100486,2026-03-31,CUST-0084,Office Chair,7,18999.0,132993.0,PKR,,Completed,Missing payment_method,1
+TXN-100007,2026-03-09,CUST-0036,Desk Organizer,2,1799.0,3598.0,PKR,Bank Transfer,Completed,Exact duplicate row,1
+TXN-100819,2026-05-30,CUST-0211,Standing Desk,2,32999.0,65998.0,PKR,Easypaisa,Completed,Exact duplicate row,1
+TXN-100903,2026-05-29,,Desk Organizer,2,1799.0,3598.0,PKR,JazzCash,Pending,Missing customer_id,1
+TXN-100703,2026-04-25,CUST-0081,Standing Desk,3,32999.0,98997.0,PKR,Bank Transfer,Completed,Exact duplicate row,1
+TXN-100319,2026-05-16,CUST-0113,USB-C Cable,5,899.0,4495.0,PKR,Easypaisa,Pending,Exact duplicate row,1
+TXN-100776,2026-01-05,CUST-0109,Backpack,2,4499.0,14186.26,PKR,Easypaisa,Pending,Amount mismatch (total != qty x price),1
+TXN-100595,2026-02-15,,Backpack,8,4499.0,35992.0,PKR,Bank Transfer,Pending,Missing customer_id,1
+TXN-100263,2026-06-10,CUST-0221,Desk Organizer,2,1799.0,3598.0,PKR,JazzCash,Pending,Duplicate transaction_id,1
+TXN-100346,2026-01-12,CUST-0017,Water Bottle 1L,2,1299.0,2598.0,PKR,Easypaisa,Completed,Exact duplicate row,1
+TXN-100689,2026-04-23,CUST-0292,Backpack,6,4499.0,26994.0,pkr ,Card,Pending,Invalid currency,1
+TXN-100825,2026-04-18,CUST-0130,Desk Organizer,9,1799.0,20583.63,PKR,Card,Pending,Amount mismatch (total != qty x price),1
+TXN-100931,2026-06-09,,Desk Organizer,7,1799.0,12593.0,PKR,Cash,Refunded,Missing customer_id,1
+TXN-100473,2026-05-17,CUST-0148,Office Chair,9,18999.0,170991.0,PKR,Card,Completed,Exact duplicate row,1
+TXN-100346,2026-01-12,CUST-0017,Water Bottle 1L,2,1299.0,2598.0,PKR,Easypaisa,Completed,Exact duplicate row,1
+TXN-100537,2026-03-16,CUST-0098,Desk Organizer,4,1799.0,4101.86,PKR,JazzCash,Completed,Amount mismatch (total != qty x price),1
+TXN-100634,2026-03-22,CUST-0103,Ballpoint Pen (Pack of 10),5,499.0,2495.0,USD,Easypaisa,Completed,Invalid currency,1
+TXN-100497,2026-05-05,CUST-0224,Water Bottle 1L,5,1299.0,6495.0,PKR,Card,Completed,Exact duplicate row,1
+TXN-100676,2026-05-03,CUST-0075,Wireless Mouse,7,2499.0,19235.19,PKR,Easypaisa,Completed,Amount mismatch (total != qty x price),1
+TXN-100611,2026-04-05,,Laptop Stand,7,3499.0,24493.0,PKR,Bank Transfer,Completed,Missing customer_id,1
+TXN-100590,2026-01-25,CUST-0089,Backpack,1,4499.0,3803.1,PKR,Easypaisa,Completed,Amount mismatch (total != qty x price),1
+TXN-100497,2026-05-05,CUST-0224,Water Bottle 1L,5,1299.0,6495.0,PKR,Card,Completed,Exact duplicate row,1
+TXN-100509,2027-03-15,CUST-0286,Laptop Stand,5,3499.0,17495.0,PKR,Bank Transfer,Completed,Future-dated transaction,1
+TXN-100290,2026-01-16,CUST-0104,Office Chair,4,18999.0,134501.43,PKR,Bank Transfer,Completed,Amount mismatch (total != qty x price),1
+TXN-100732,2026-05-23,CUST-0130,Standing Desk,1,32999.0,32999.0,PKR,,Completed,Missing payment_method,1
+TXN-100434,2026-06-05,CUST-0137,Desk Organizer,4,1799.0,7196.0,PKR,Bank Transfer,Refunded,Duplicate transaction_id,1
+TXN-100380,2026-06-28,,Laptop Stand,9,3499.0,31491.0,PKR,JazzCash,Completed,Missing customer_id,1
+TXN-100508,2026-01-10,CUST-0249,Laptop Stand,2,3499.0,6998.0,PKR,JazzCash,Completed,Exact duplicate row,1
+TXN-100084,2026-02-08,CUST-0019,Desk Organizer,6,1799.0,10794.0,PKR,JazzCash,Complete,Invalid status,1
+TXN-100972,2026-02-14,CUST-0006,Office Chair,5,18999.0,94995.0,PKR,Easypaisa,Completed,Duplicate transaction_id,1
+TXN-100453,2026-06-01,CUST-0215,Office Chair,6,18999.0,113994.0,PKR,JazzCash,Completed,Exact duplicate row,1
+TXN-100443,2026-04-22,,Office Chair,8,18999.0,151992.0,PKR,Easypaisa,Refunded,Missing customer_id,1
+TXN-100603,2026-05-23,CUST-0132,USB-C Cable,6,899.0,7128.6,PKR,Cash,Completed,Amount mismatch (total != qty x price),1
+TXN-100503,2026-05-29,CUST-0161,Water Bottle 1L,6,1299.0,7794.0,PKR,Card,Refunded,Exact duplicate row,1
+TXN-100834,2026-03-02,,Desk Organizer,8,1799.0,14392.0,PKR,Card,Completed,Missing customer_id,1
+TXN-100073,2026-02-20,,Backpack,2,4499.0,8998.0,PKR,Easypaisa,Completed,Missing customer_id,1
+TXN-100851,2026-04-18,CUST-0086,Water Bottle 1L,8,1299.0,17244.41,PKR,Easypaisa,Completed,Amount mismatch (total != qty x price),1
+TXN-100312,2026-03-15,,Ballpoint Pen (Pack of 10),8,499.0,3992.0,PKR,JazzCash,Pending,Missing customer_id,1
+TXN-100599,2026-03-09,CUST-0053,Water Bottle 1L,8,1299.0,10392.0,PKR,Cash,Completed,Exact duplicate row,1
+TXN-100671,2026-04-27,CUST-0247,Backpack,3,4499.0,7758.61,PKR,Bank Transfer,Completed,Amount mismatch (total != qty x price),1
+TXN-100369,2026-04-19,CUST-0210,Desk Organizer,7,1799.0,12593.0,PKR,Bank Transfer,Completed,Exact duplicate row,1
+TXN-100134,2026-05-21,CUST-0147,Office Chair,2,18999.0,37998.0,PKR,Easypaisa,Refunded,Exact duplicate row,1
+TXN-100364,2026-02-14,CUST-0228,Desk Organizer,5,1799.0,8995.0,Rs,JazzCash,Completed,Invalid currency,1
+TXN-100243,2026-05-20,CUST-0133,Desk Organizer,3,1799.0,5397.0,PKR,Cash,Completed,Exact duplicate row,1
+TXN-100276,2026-03-07,CUST-0252,Standing Desk,6,32999.0,177968.58,PKR,Cash,Refunded,Amount mismatch (total != qty x price),1
+TXN-100301,2026-03-18,CUST-0109,Backpack,6,4499.0,21707.07,PKR,Card,Completed,Amount mismatch (total != qty x price),1
+TXN-100369,2026-04-19,CUST-0210,Desk Organizer,7,1799.0,12593.0,PKR,Bank Transfer,Completed,Exact duplicate row,1
+TXN-100091,2026-01-19,CUST-0154,Wireless Mouse,1,2499.0,2499.0,PKR,,Completed,Missing payment_method,1
+TXN-100302,2026-03-11,CUST-0221,Laptop Stand,7,3499.0,41951.43,PKR,Easypaisa,Completed,Amount mismatch (total != qty x price),1
+TXN-100379,2026-05-24,CUST-0168,Backpack,7,4499.0,23320.45,PKR,JazzCash,Completed,Amount mismatch (total != qty x price),1
+TXN-100811,2026-05-26,CUST-0132,USB-C Cable,6,899.0,5394.0,PKR,Easypaisa,Completed,Exact duplicate row,1
+TXN-100963,2026-03-20,CUST-0230,Water Bottle 1L,6,1299.0,8294.42,PKR,Card,Completed,Amount mismatch (total != qty x price),1
+TXN-100473,2026-05-17,CUST-0148,Office Chair,9,18999.0,170991.0,PKR,Card,Completed,Exact duplicate row,1
+TXN-100134,2026-05-21,CUST-0147,Office Chair,2,18999.0,37998.0,PKR,Easypaisa,Refunded,Exact duplicate row,1
+TXN-100768,2026-04-23,CUST-0230,Wireless Mouse,3,2499.0,8472.71,PKR,Card,Pending,Amount mismatch (total != qty x price),1
+TXN-100011,2026-01-09,CUST-0234,Laptop Stand,7,3499.0,40228.23,PKR,Bank Transfer,Pending,Amount mismatch (total != qty x price),1
+TXN-100990,2026-03-17,CUST-0233,Water Bottle 1L,9,1299.0,12295.73,PKR,Bank Transfer,Completed,Amount mismatch (total != qty x price),1
+TXN-100688,2026-04-12,,Office Chair,3,18999.0,56997.0,PKR,Card,Pending,Missing customer_id,1
+TXN-100087,2026-04-08,CUST-0210,Ballpoint Pen (Pack of 10),8,499.0,3992.0,PKR,JazzCash,unknown,Invalid status,1
+TXN-100017,2026-03-03,CUST-0022,USB-C Cable,3,899.0,2697.0,PKR,Easypaisa,DONE,Invalid status,1
+TXN-100895,2027-03-15,CUST-0297,Ballpoint Pen (Pack of 10),7,499.0,3493.0,PKR,Card,Refunded,Future-dated transaction,1
+TXN-100042,2026-04-30,CUST-0001,Laptop Stand,4,3499.0,18118.8,PKR,JazzCash,Completed,Amount mismatch (total != qty x price),1
+TXN-100910,2026-03-04,CUST-0044,Water Bottle 1L,7,1299.0,9093.0,PKR,,Pending,Missing payment_method,1
+TXN-100382,2026-01-16,CUST-0008,USB-C Cable,3,899.0,2692.45,PKR,Bank Transfer,Completed,Amount mismatch (total != qty x price),1
+TXN-100563,2026-06-17,CUST-0268,Notebook A5,8,350.0,4044.42,PKR,Card,Completed,Amount mismatch (total != qty x price),1
+TXN-100248,2026-04-15,,Standing Desk,3,32999.0,98997.0,PKR,Card,Completed,Missing customer_id,1
+TXN-100239,2026-01-07,,Desk Organizer,1,1799.0,1799.0,PKR,Card,Pending,Missing customer_id,1
+TXN-100953,2026-01-01,CUST-0126,Backpack,7,4499.0,31493.0,PKR,,Pending,Missing payment_method,1
+TXN-100778,2026-05-06,,Desk Organizer,6,1799.0,10794.0,PKR,JazzCash,Completed,Missing customer_id,1
+TXN-100338,2027-03-15,CUST-0294,Notebook A5,3,350.0,1050.0,PKR,Cash,Completed,Future-dated transaction,1
+TXN-100424,2026-01-11,CUST-0144,Notebook A5,2,350.0,700.0,PKR,JazzCash,DONE,Invalid status,1
+TXN-100606,2026-02-17,,Backpack,8,4499.0,35992.0,PKR,Easypaisa,Pending,Missing customer_id,1
+TXN-100120,2026-05-18,CUST-0008,Standing Desk,2,32999.0,92337.42,PKR,Bank Transfer,Completed,Amount mismatch (total != qty x price),1
+TXN-100007,2026-03-09,CUST-0036,Desk Organizer,2,1799.0,3598.0,PKR,Bank Transfer,Completed,Exact duplicate row,1
+TXN-100601,2026-05-03,CUST-0230,Notebook A5,6,350.0,2100.0,PKR,Card,Completed,Exact duplicate row,1
+TXN-100969,2026-03-31,CUST-0043,Standing Desk,3,32999.0,98997.0,PKR,JazzCash,Pending,Exact duplicate row,1
+TXN-100444,2026-01-25,CUST-0075,USB-C Cable,8,899.0,7192.0,PKR,,Refunded,Missing payment_method,1
+TXN-100348,2026-06-23,CUST-0271,USB-C Cable,8,899.0,10443.49,PKR,Bank Transfer,Refunded,Amount mismatch (total != qty x price),1
+TXN-100411,2026-06-09,,Notebook A5,4,350.0,1400.0,PKR,Cash,Completed,Missing customer_id,1
+TXN-100476,2026-04-18,CUST-0286,Laptop Stand,7,3499.0,24493.0,PKR,,Completed,Missing payment_method,1
+TXN-100105,2026-01-15,CUST-0144,USB-C Cable,5,899.0,4495.0,PKR,Bank Transfer,Refunded,Exact duplicate row,1
+TXN-100416,2026-01-01,CUST-0077,Ballpoint Pen (Pack of 10),5,499.0,2495.0,PKR,Bank Transfer,unknown,Invalid status,1
+TXN-100074,2026-01-06,CUST-0140,Notebook A5,2,350.0,600.4,PKR,Card,Pending,Amount mismatch (total != qty x price),1
+TXN-100455,2026-05-23,CUST-0084,Wireless Mouse,2,2499.0,4998.0,PKR,JazzCash,DONE,Invalid status,1
+TXN-100876,2026-03-05,CUST-0076,Water Bottle 1L,6,1299.0,7794.0,PKR,,Refunded,Missing payment_method,1
+TXN-100524,2026-03-04,CUST-0061,Backpack,6,4499.0,16947.7,PKR,Cash,Completed,Amount mismatch (total != qty x price),1
+TXN-100507,2026-04-22,CUST-0262,Backpack,5,4499.0,27092.93,PKR,Easypaisa,Pending,Amount mismatch (total != qty x price),1
+TXN-100170,2026-01-14,CUST-0112,Desk Organizer,1,1799.0,1799.0,PKR,,Completed,Missing payment_method,1
+TXN-100054,2026-05-10,CUST-0110,Office Chair,2,18999.0,56403.64,PKR,Cash,Pending,Amount mismatch (total != qty x price),1
+TXN-100143,2026-03-11,CUST-0176,Wireless Mouse,7,2499.0,17493.0,PKR,JazzCash,Pending,Exact duplicate row,1
+TXN-100814,2026-04-27,,Standing Desk,1,32999.0,32999.0,PKR,Bank Transfer,Completed,Missing customer_id,1
+TXN-100968,2026-01-19,,Ballpoint Pen (Pack of 10),1,499.0,499.0,PKR,JazzCash,Refunded,Missing customer_id,1
+TXN-100480,2026-05-12,CUST-0062,Ballpoint Pen (Pack of 10),2,499.0,1197.57,PKR,Bank Transfer,Completed,Amount mismatch (total != qty x price),1
+TXN-100528,2026-05-08,CUST-0150,USB-C Cable,1,899.0,899.0,pkr ,Cash,Pending,Invalid currency,1
+TXN-100841,2026-05-24,CUST-0093,Wireless Mouse,9,2499.0,22491.0,PKR,,Completed,Missing payment_method,1
+TXN-100607,2026-03-11,CUST-0107,Standing Desk,4,32999.0,131996.0,PKR,,Completed,Missing payment_method,1
+TXN-100398,2026-01-16,CUST-0047,Ballpoint Pen (Pack of 10),6,499.0,2905.39,PKR,Cash,Pending,Amount mismatch (total != qty x price),1
+TXN-100840,2026-03-30,,Laptop Stand,8,3499.0,27992.0,PKR,JazzCash,Completed,Missing customer_id,1
+TXN-100619,2026-03-01,,Notebook A5,3,350.0,1050.0,PKR,JazzCash,Completed,Missing customer_id,1
+TXN-100050,2026-06-12,CUST-0298,Wireless Mouse,5,2499.0,12495.0,PKR,Easypaisa,Refunded,Exact duplicate row,1
+TXN-100503,2026-05-29,CUST-0161,Water Bottle 1L,6,1299.0,7794.0,PKR,Card,Refunded,Exact duplicate row,1
+TXN-100050,2026-06-12,CUST-0298,Wireless Mouse,5,2499.0,12495.0,PKR,Easypaisa,Refunded,Exact duplicate row,1
+TXN-100459,2026-05-23,CUST-0256,Water Bottle 1L,5,1299.0,6495.0,PKR,,Refunded,Missing payment_method,1
+TXN-100866,2026-05-17,,Standing Desk,9,32999.0,296991.0,PKR,Cash,Pending,Missing customer_id,1
+TXN-100202,2026-06-06,,Ballpoint Pen (Pack of 10),8,499.0,3992.0,PKR,Easypaisa,Pending,Missing customer_id,1
+TXN-100144,2026-06-07,CUST-0101,Notebook A5,2,350.0,700.0,PKR,Cash,unknown,Invalid status,1
+TXN-100447,2026-05-24,CUST-0036,Notebook A5,6,350.0,2100.0,PKR,Card,Refunded,Exact duplicate row,1
+TXN-100508,2026-01-10,CUST-0249,Laptop Stand,2,3499.0,6998.0,PKR,JazzCash,Completed,Exact duplicate row,1
+TXN-100453,2026-06-01,CUST-0215,Office Chair,6,18999.0,113994.0,PKR,JazzCash,Completed,Exact duplicate row,1
+TXN-100407,2026-05-30,,Laptop Stand,1,3499.0,3499.0,PKR,Cash,Completed,Missing customer_id,1
+TXN-100718,2026-03-31,CUST-0298,USB-C Cable,9,899.0,10675.92,PKR,Cash,Completed,Amount mismatch (total != qty x price),1
+TXN-100038,2026-03-19,CUST-0103,Water Bottle 1L,3,1299.0,3897.0,PKR,Bank Transfer,unknown,Invalid status,1
+TXN-100710,2026-01-23,CUST-0160,USB-C Cable,9,899.0,7304.28,PKR,Card,Pending,Amount mismatch (total != qty x price),1
+TXN-100447,2026-05-24,CUST-0036,Notebook A5,6,350.0,2100.0,PKR,Card,Refunded,Exact duplicate row,1
+TXN-100618,2026-05-26,CUST-0272,Wireless Mouse,5,2499.0,11974.06,PKR,Cash,Completed,Amount mismatch (total != qty x price),1
+TXN-100234,2026-01-11,CUST-0239,Desk Organizer,3,1799.0,3416.62,PKR,Bank Transfer,Completed,Amount mismatch (total != qty x price),1
+TXN-100969,2026-03-31,CUST-0043,Standing Desk,3,32999.0,98997.0,PKR,JazzCash,Pending,Exact duplicate row,1
+TXN-100811,2026-05-26,CUST-0132,USB-C Cable,6,899.0,5394.0,PKR,Easypaisa,Completed,Exact duplicate row,1
+TXN-100601,2026-05-03,CUST-0230,Notebook A5,6,350.0,2100.0,PKR,Card,Completed,Exact duplicate row,1
+TXN-100410,2026-06-10,CUST-0061,Standing Desk,5,32999.0,130148.04,PKR,Card,Pending,Amount mismatch (total != qty x price),1
+TXN-100408,2026-06-12,,USB-C Cable,8,899.0,7192.0,PKR,Cash,Completed,Missing customer_id,1
+TXN-100430,2026-06-24,CUST-0150,Backpack,4,4499.0,17996.0,PKR,,Completed,Missing payment_method,1

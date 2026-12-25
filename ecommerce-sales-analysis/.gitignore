@@ -1,0 +1,3 @@
+# Large source dataset is downloaded automatically by analysis.py
+data/*.xlsx
+data/*.zip
